@@ -1,0 +1,330 @@
+[Script Info]
+Title: Default Aegisub file
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.41,0:00:13.43,Flashback_Italics - Top,News,0,0,0,,A large passenger jet crashed into a \Nsuburban area early this morning at 9:26 AM.
+Dialogue: 0,0:00:14.09,0:00:17.27,Flashback_Italics - Top,News,0,0,0,,This disaster is unprecedented \Nsince the founding of the HAC.
+Dialogue: 0,0:00:17.27,0:00:19.64,Flashback_Italics - Top,News,0,0,0,,The Commission has deployed \Na special investigation team
+Dialogue: 0,0:00:19.64,0:00:21.59,Flashback_Italics - Top,News,0,0,0,,and the cause of the incident \Nis now being looked at.
+Dialogue: 0,0:00:22.23,0:00:24.73,Flashback - Top,Reporter,0,0,0,,What's the situation at the scene? \NCould you tell us a bit more?
+Dialogue: 0,0:00:24.73,0:00:28.27,Flashback,Commission Person,0,0,0,,Please step back! Step back! \NAll media personnel, please halt!
+Dialogue: 0,0:00:26.46,0:00:29.30,Flashback - Top,Rescuer,0,0,0,,You guys, go to your \Nassigned posts! Quickly!
+Dialogue: 0,0:00:38.73,0:00:40.54,Flashback_Italics,Liu Zhen,0,0,0,,Finally managed to sneak in.
+Dialogue: 0,0:00:50.18,0:00:53.54,Flashback,Liu Zhen,0,0,0,,Why are air disasters still \Nhappening in this day and age...?
+Dialogue: 0,0:02:50.57,0:02:51.51,Main,Boy A,0,0,0,,Watch this!
+Dialogue: 0,0:02:53.91,0:02:55.48,Main,Boy B,0,0,0,,Kick it here!
+Dialogue: 0,0:02:55.77,0:02:59.34,Main,Boy A,0,0,0,,Why are you spacing out?\NGive me the ball!
+Dialogue: 0,0:03:07.99,0:03:09.26,Main,Dean,0,0,0,,Liu Zhen.
+Dialogue: 0,0:03:09.89,0:03:12.65,Main,Dean,0,0,0,,Leave the kids to solve their own problems.
+Dialogue: 0,0:03:12.65,0:03:14.07,Main,Dean,0,0,0,,You shouldn't worry yourself too much.
+Dialogue: 0,0:03:16.04,0:03:20.19,Main,Liu Zhen,0,0,0,,Oh, now that you're the orphanage director, \Nyou sure speak with authority.
+Dialogue: 0,0:03:20.19,0:03:22.15,Main,Dean,0,0,0,,Don't tease me, Great Reporter Liu.
+Dialogue: 0,0:03:22.47,0:03:23.68,Main,Liu Zhen,0,0,0,,Stop right there.
+Dialogue: 0,0:03:23.95,0:03:25.93,Main,Liu Zhen,0,0,0,,Showering each other with compliments\Nafter meeting for the first time in a decade?
+Dialogue: 0,0:03:25.93,0:03:27.67,Main,Liu Zhen,0,0,0,,I don't know where to hide my face.
+Dialogue: 0,0:03:28.70,0:03:30.36,Main,Dean,0,0,0,,Hey, you started it.
+Dialogue: 0,0:03:30.68,0:03:35.19,Main - Top,Boy A in background,0,0,0,,What's wrong with you? Haven't you\Nany manners? You made him cry!
+Dialogue: 0,0:03:31.10,0:03:35.19,Main,Liu Zhen,0,0,0,,Back to the main topic. \NI want to leave this child with you.
+Dialogue: 0,0:03:36.22,0:03:37.84,Main,Dean,0,0,0,,She is also...?
+Dialogue: 0,0:03:37.84,0:03:40.81,Main,Liu Zhen,0,0,0,,Yes, an orphan. I did some digging.
+Dialogue: 0,0:03:40.81,0:03:43.21,Main,Liu Zhen,0,0,0,,Her family all perished in that disaster.
+Dialogue: 0,0:03:43.85,0:03:45.63,Main,Dean,0,0,0,,You mean that plane crash?
+Dialogue: 0,0:03:45.63,0:03:47.22,Main,Dean,0,0,0,,There were survivors?
+Dialogue: 0,0:03:47.22,0:03:48.47,Main,Dean,0,0,0,,Why didn't anyone report on it?
+Dialogue: 0,0:03:51.13,0:03:54.73,Main,Liu Zhen,0,0,0,,Because I found her first and snuck her out.
+Dialogue: 0,0:03:54.73,0:03:56.14,Main,Dean,0,0,0,,You? Why?
+Dialogue: 0,0:03:56.63,0:04:00.03,Flashback,Liu Zhen,0,0,0,,Behind that disaster lies \Ntoo many hidden scandals.
+Dialogue: 0,0:04:00.72,0:04:03.48,Flashback,Liu Zhen,0,0,0,,I was afraid she might \Nbecome the next victim.
+Dialogue: 0,0:04:04.28,0:04:09.86,Flashback,Editor,0,0,0,,News record - Behind the Disaster: \NThe Heroes' Collective Failure.
+Dialogue: 0,0:04:09.86,0:04:11.32,Flashback,Editor,0,0,0,,Are you stupid, or are you insane?
+Dialogue: 0,0:04:11.73,0:04:13.32,Flashback,Editor,0,0,0,,I told you to report on the accident.
+Dialogue: 0,0:04:13.32,0:04:15.40,Flashback,Editor,0,0,0,,Why are you out here pointing \Nfingers at the heroes?
+Dialogue: 0,0:04:17.02,0:04:19.75,Flashback,Liu Zhen,0,0,0,,But why didn't anyone \Nrender aid to the plane?
+Dialogue: 0,0:04:19.75,0:04:23.55,Flashback,Liu Zhen,0,0,0,,Even if we don't dig up the truth, \Nthat doesn't mean people don't care about it!
+Dialogue: 0,0:04:23.55,0:04:25.87,Flashback,Editor,0,0,0,,They need proper guidance!
+Dialogue: 0,0:04:25.87,0:04:28.05,Flashback,Editor,0,0,0,,Doubt would heavily affect Trust Values.
+Dialogue: 0,0:04:28.05,0:04:30.34,Flashback,Editor,0,0,0,,Do you think that would make \Nthe world better, or worse?
+Dialogue: 0,0:04:47.32,0:04:49.52,Flashback,Liu Zhen,0,0,0,,But they believed in those heroes so much.
+Dialogue: 0,0:04:49.52,0:04:52.48,Flashback,Liu Zhen,0,0,0,,Even when faced with death, \Nthey never thought they'd be abandoned.
+Dialogue: 0,0:04:52.48,0:04:54.99,Flashback,Editor,0,0,0,,Huh? What are you talking about?
+Dialogue: 0,0:04:54.99,0:04:56.51,Flashback,Editor,0,0,0,,Who's abandoning who?
+Dialogue: 0,0:04:56.51,0:04:57.94,Flashback,Editor,0,0,0,,Don't make me repeat myself.
+Dialogue: 0,0:04:57.94,0:04:59.98,Flashback,Editor,0,0,0,,This was an accident! \NAn accident! Ac-ci-dent!
+Dialogue: 0,0:05:01.53,0:05:05.69,Flashback,Editor,0,0,0,,All right. There's something else people \Ncare more about that I need you to report on.
+Dialogue: 0,0:05:05.69,0:05:07.67,Flashback,Editor,0,0,0,,I've already arranged things with \Nthe Food and Travel department.
+Dialogue: 0,0:05:07.67,0:05:09.01,Flashback,Editor,0,0,0,,We're going to temporarily \Ntransfer you there.
+Dialogue: 0,0:05:09.01,0:05:11.86,Flashback,Editor,0,0,0,,We'll see how things go \Nand decide from there.
+Dialogue: 0,0:05:12.71,0:05:13.68,Flashback,Liu Zhen,0,0,0,,No need.
+Dialogue: 0,0:05:14.69,0:05:15.72,Flashback,Liu Zhen,0,0,0,,I resign.
+Dialogue: 0,0:05:37.78,0:05:41.15,Flashback,Security,0,0,0,,Hey, what are you doing? Hey, you!
+Dialogue: 0,0:05:41.60,0:05:44.55,Flashback,Young man,0,0,0,,Investigate the crash! Accept fear!
+Dialogue: 0,0:05:44.55,0:05:46.38,Flashback,Young man,0,0,0,,Give the world the truth!
+Dialogue: 0,0:05:47.28,0:05:48.78,Flashback,Security,0,0,0,,Hey, stop!
+Dialogue: 0,0:05:47.95,0:05:48.78,Flashback,Young man,0,0,0,,Investigate the crash!
+Dialogue: 0,0:05:48.78,0:05:53.03,Flashback,Young man,0,0,0,,Accept fear! Give the world the truth!
+Dialogue: 0,0:05:56.13,0:05:56.71,Flashback,Young man,0,0,0,,Let me go!
+Dialogue: 0,0:05:56.71,0:06:00.06,Flashback - Top,Security,0,0,0,,What are you blabbering about? \NGet the hell out of here!
+Dialogue: 0,0:05:57.53,0:06:00.66,Flashback,Young man,0,0,0,,Let me go! I have the right to pass out flyers!
+Dialogue: 0,0:06:03.01,0:06:04.69,Flashback,Liu Zhen,0,0,0,,What do you mean by \Nwhat you just said?
+Dialogue: 0,0:06:07.46,0:06:09.61,Flashback,Young man,0,0,0,,The crash wasn't a natural disaster! \NIt was caused by human hands!
+Dialogue: 0,0:06:09.61,0:06:11.99,Flashback,Young man,0,0,0,,It was caused by the whirlpool \Nof conflict between Heroes!
+Dialogue: 0,0:06:13.18,0:06:14.62,Flashback,Liu Zhen,0,0,0,,I was asking about what you said after that.
+Dialogue: 0,0:06:15.45,0:06:16.94,Flashback,Liu Zhen,0,0,0,,What do you mean, "accept fear"?
+Dialogue: 0,0:06:19.53,0:06:20.94,Flashback,Young man,0,0,0,,Do you know about the Glimmer Lab?
+Dialogue: 0,0:06:21.30,0:06:22.31,Flashback,Liu Zhen,0,0,0,,Of course.
+Dialogue: 0,0:06:22.99,0:06:24.83,Flashback,Young man,0,0,0,,Let's go. We'll talk elsewhere.
+Dialogue: 0,0:06:26.89,0:06:27.73,Main,Dean,0,0,0,,Liu Zhen.
+Dialogue: 0,0:06:28.73,0:06:30.55,Main,Dean,0,0,0,,Great Reporter Liu!
+Dialogue: 0,0:06:30.55,0:06:33.53,Main,Liu Zhen,0,0,0,,Ah, sorry, I zoned out.
+Dialogue: 0,0:06:34.81,0:06:38.97,Main,Dean,0,0,0,,Seeing you so out of it makes me think \Nthings are more complicated than I thought.
+Dialogue: 0,0:06:39.45,0:06:41.65,Main,Liu Zhen,0,0,0,,I did have some ideas myself,
+Dialogue: 0,0:06:41.65,0:06:45.56,Main,Liu Zhen,0,0,0,,but in the end, I still think it's better \Nto leave the child in your care.
+Dialogue: 0,0:06:46.02,0:06:47.77,Main,Dean,0,0,0,,Thank you for your trust in me.
+Dialogue: 0,0:06:47.77,0:06:51.86,Main,Dean,0,0,0,,Helping these children grow was my \Nreason for building this orphanage.
+Dialogue: 0,0:06:52.42,0:06:55.32,Main,Liu Zhen,0,0,0,,I know. A real hero.
+Dialogue: 0,0:06:55.32,0:06:58.82,Main,Dean,0,0,0,,Oh, stop it. Don't you get started again.
+Dialogue: 0,0:06:58.82,0:07:00.32,Main,Boy A,0,0,0,,No way!
+Dialogue: 0,0:07:00.91,0:07:02.69,Main,Boys,0,0,0,,Guess again, guess again!
+Dialogue: 0,0:07:03.47,0:07:06.48,Main,Miss Zhao,0,0,0,,All right, all right. Let's try again.
+Dialogue: 0,0:07:08.19,0:07:10.69,Main,Miss Zhao,0,0,0,,Which hand is holding the candy?
+Dialogue: 0,0:07:11.57,0:07:15.27,Main,Boys,0,0,0,,Whoa, if you guess correctly again, \Nthen that's ten in a row!
+Dialogue: 0,0:07:17.08,0:07:19.60,Main,Boys,0,0,0,,Hurry up and take a guess!
+Dialogue: 0,0:07:35.28,0:07:36.05,Main,Cyan,0,0,0,,Over...
+Dialogue: 0,0:07:37.56,0:07:38.49,Main,Cyan,0,0,0,,here!
+Dialogue: 0,0:07:45.61,0:07:50.32,Main,Boys,0,0,0,,Whoa! She got it right again! \NMiss Zhao, are you helping her?
+Dialogue: 0,0:07:45.61,0:07:48.10,Main - Top,Boys,0,0,0,,She actually got it right!
+Dialogue: 0,0:07:49.29,0:07:52.49,Main - Top,Miss Zhao,0,0,0,,No, no, I didn't cheat.
+Dialogue: 0,0:07:52.49,0:07:54.78,Main - Top,Boys,0,0,0,,No fair! Try again!
+Dialogue: 0,0:07:52.49,0:07:54.78,Main,Dean,0,0,0,,Looks like she really is lucky.
+Dialogue: 0,0:07:56.37,0:07:58.97,Main,Liu Zhen,0,0,0,,I don't know if that's fortune or misfortune.
+Dialogue: 0,0:07:59.26,0:08:01.43,Main,Dean,0,0,0,,Oh, right. What's her name?
+Dialogue: 0,0:08:02.79,0:08:05.18,Main,Liu Zhen,0,0,0,,Let's call her... Cyan.
+Dialogue: 0,0:08:05.85,0:08:07.13,Main,Liu Zhen,0,0,0,,Like the color cyan.
+Dialogue: 0,0:08:11.44,0:08:12.65,Main,Boy A,0,0,0,,I actually got it!
+Dialogue: 0,0:08:12.65,0:08:18.03,Main,Boy A,0,0,0,,I got Cyan to help me pull a card \Nand I actually got the golden SSR!
+Dialogue: 0,0:08:18.03,0:08:21.83,Main,Girl,0,0,0,,I want one too... Where is Cyan?
+Dialogue: 0,0:08:22.79,0:08:24.97,Main,Kids,0,0,0,,Cyan, pull a card for me, pretty please?
+Dialogue: 0,0:08:25.65,0:08:28.82,Main,Kids,0,0,0,,Cyan, I want one too, I want one too!
+Dialogue: 0,0:08:27.79,0:08:30.06,Main,Kids,0,0,0,,Pull for me! Pull for me!
+Dialogue: 0,0:08:30.06,0:08:33.50,Main,Kids,0,0,0,,I was here first! Pull for me first!
+Dialogue: 0,0:08:33.50,0:08:37.81,Main,Miss Zhao,0,0,0,,What are you guys doing, \Nbullying Cyan? Leave her be!
+Dialogue: 0,0:08:41.13,0:08:44.95,Main,Miss Zhao,0,0,0,,Goodness. These kids just bully \Nlittle girls all the time.
+Dialogue: 0,0:08:44.95,0:08:47.60,Main,Miss Zhao,0,0,0,,Don't you worry. With Miss Zhao here, \Nyou don't need to be afraid.
+Dialogue: 0,0:08:48.79,0:08:49.76,Main,Cyan,0,0,0,,Not scared.
+Dialogue: 0,0:08:49.76,0:08:53.65,Main,Miss Zhao,0,0,0,,Want to come draw with me, little Cyan?
+Dialogue: 0,0:08:53.65,0:08:56.98,Main,Miss Zhao,0,0,0,,See this? We should draw something \Non this piece of paper.
+Dialogue: 0,0:08:57.24,0:08:59.57,Main,Miss Zhao,0,0,0,,You can think of this as a treasure map.
+Dialogue: 0,0:08:59.57,0:09:04.53,Main,Miss Zhao,0,0,0,,Think carefully about where a treasure \Nmight be hidden, then draw an X there.
+Dialogue: 0,0:09:04.85,0:09:08.86,Main,Miss Zhao,0,0,0,,Don't be nervous, Cyan. Just draw from \Nyour gut feeling. Your gut feeling!
+Dialogue: 0,0:09:13.65,0:09:16.93,Main,Miss Zhao,0,0,0,,My husband's been bald for over ten \Nyears and he's finally been blessed
+Dialogue: 0,0:09:16.93,0:09:19.57,Main,Miss Zhao,0,0,0,,and is regrowing hair! Thank heavens!
+Dialogue: 0,0:09:20.09,0:09:22.41,Main,Miss Zhao,0,0,0,,We moved houses and our \Nluck's been different!
+Dialogue: 0,0:09:22.41,0:09:26.51,Main,Miss Zhao,0,0,0,,We're sleeping better! \NLook, don't I even look younger?
+Dialogue: 0,0:09:26.51,0:09:29.69,Main,Woman E,0,0,0,,You mean, Cyan picked out \Na new address for you,
+Dialogue: 0,0:09:29.69,0:09:31.39,Main,Woman E,0,0,0,,and once you moved there, \Nyour luck's been great?
+Dialogue: 0,0:09:31.39,0:09:35.98,Main,Miss Zhao,0,0,0,,Exactly! Thanks to her blessed hand, \Nmy dying marriage has been saved!
+Dialogue: 0,0:09:39.21,0:09:41.84,Main,Woman A (Qian),0,0,0,,Cyan, here, this is for you.
+Dialogue: 0,0:09:45.36,0:09:48.75,Main,Qian,0,0,0,,Look! I've put the pictures of \Nthree boys on the chocolates.
+Dialogue: 0,0:09:50.12,0:09:53.02,Main,Qian,0,0,0,,Eat the one that you think looks the best!
+Dialogue: 0,0:09:53.02,0:09:56.02,Main,Qian,0,0,0,,Don't worry, that's edible ink.
+Dialogue: 0,0:09:56.02,0:09:57.15,Main,Qian,0,0,0,,Pick one and try!
+Dialogue: 0,0:09:57.15,0:10:00.11,Main,Woman E,0,0,0,,Hey, did you hear? Qian suddenly quit!
+Dialogue: 0,0:10:00.11,0:10:01.76,Main,Woman G,0,0,0,,I heard it's because she's getting married!
+Dialogue: 0,0:10:01.76,0:10:05.97,Main,Woman G,0,0,0,,The guy looked like a regular employee, \Nbut turns out his dad was the CEO!
+Dialogue: 0,0:10:05.97,0:10:09.37,Main,Woman G,0,0,0,,What a transformation! She gets \Nto move into a mansion now!
+Dialogue: 0,0:10:09.37,0:10:10.41,Main,Woman G,0,0,0,,She's so lucky.
+Dialogue: 0,0:10:10.41,0:10:12.41,Main,Woman E,0,0,0,,I heard that before she \Ndecided on who to marry,
+Dialogue: 0,0:10:12.41,0:10:14.47,Main,Woman E,0,0,0,,she asked Cyan to help her take a look.
+Dialogue: 0,0:10:15.21,0:10:18.04,Main,Women,0,0,0,,Looks like Cyan really is a lucky star!
+Dialogue: 0,0:10:18.73,0:10:21.90,Main,Man M,0,0,0,,Cyan, help me decide on \Nwhich stock I should buy!
+Dialogue: 0,0:10:22.34,0:10:25.91,Main,Man C,0,0,0,,Cyan, my son got accepted \Ninto three universities!
+Dialogue: 0,0:10:25.91,0:10:27.53,Main,Man C,0,0,0,,Which school do you think \Nwill suit him best?
+Dialogue: 0,0:10:28.01,0:10:32.04,Main,Woman D,0,0,0,,My lovely grandchild, here, \Nlet Cyan touch your head.
+Dialogue: 0,0:10:32.04,0:10:34.61,Main,Woman D,0,0,0,,You're sure to become smart in the future!
+Dialogue: 0,0:10:34.61,0:10:37.17,Main,Teaching staff,0,0,0,,Cyan, help me read my fortune!
+Dialogue: 0,0:10:37.17,0:10:39.71,Main,Teaching staff,0,0,0,,Cyan, what color should I wear tomorrow?
+Dialogue: 0,0:10:39.71,0:10:42.81,Main,Teaching staff,0,0,0,,Cyan, which day should I pick \Nfor my father's funeral?
+Dialogue: 0,0:10:42.81,0:10:44.66,Main,Teaching staff,0,0,0,,Cyan, Cyan, Cyan...!
+Dialogue: 0,0:10:44.66,0:10:46.43,Main,Teaching staff,0,0,0,,Cyan, help!
+Dialogue: 0,0:10:49.79,0:10:52.97,Main,Old lady A,0,0,0,,Miss Zhao, did you bring them?
+Dialogue: 0,0:10:53.47,0:10:55.93,Main,Miss Zhao,0,0,0,,We only have a minute. Hurry.
+Dialogue: 0,0:10:56.69,0:11:01.32,Main,Old lady A,0,0,0,,Oh, so you're the Lucky Star \Nreincarnate, Little Master Cyan!
+Dialogue: 0,0:11:01.32,0:11:03.56,Main,Old lady A,0,0,0,,My old husband is gravely ill.
+Dialogue: 0,0:11:03.56,0:11:07.67,Main,Old lady A,0,0,0,,I beg that you help him make it through \Nand bless him with a swift recovery.
+Dialogue: 0,0:11:08.25,0:11:11.60,Main - Top,Old lady A,0,0,0,,Please accept these gifts.
+Dialogue: 0,0:11:09.61,0:11:12.66,Main,Miss Zhao,0,0,0,,Okay, okay, got it. \NYour wish will come true.
+Dialogue: 0,0:11:13.15,0:11:16.47,Main,Miss Zhao,0,0,0,,Little Cyan, I'm doing good deeds here.
+Dialogue: 0,0:11:16.47,0:11:19.39,Main,Miss Zhao,0,0,0,,You know they say not to \Nbrag about good deeds,
+Dialogue: 0,0:11:19.39,0:11:21.57,Main,Miss Zhao,0,0,0,,so don't tell anyone what you saw today.
+Dialogue: 0,0:11:21.57,0:11:24.94,Main,Dean,0,0,0,,I'm disappointed in you, Miss Zhao.
+Dialogue: 0,0:11:24.94,0:11:26.33,Main,Dean,0,0,0,,You're treating Cyan like a money tree!
+Dialogue: 0,0:11:26.33,0:11:29.14,Main,Miss Zhao,0,0,0,,No, Dean! That was my relative!
+Dialogue: 0,0:11:29.14,0:11:32.49,Main,Miss Zhao,0,0,0,,Her husband is ill and she said she \Nabsolutely had to see Cyan.
+Dialogue: 0,0:11:32.49,0:11:34.63,Main,Miss Zhao,0,0,0,,She forced this money onto me.
+Dialogue: 0,0:11:34.63,0:11:37.05,Main,Miss Zhao,0,0,0,,I was going to donate it to our orphanage...
+Dialogue: 0,0:11:37.05,0:11:40.56,Main,Dean,0,0,0,,I still wouldn't use such ill-gotten money, \Neven if we needed it!
+Dialogue: 0,0:11:41.71,0:11:44.40,Main,Miss Zhao,0,0,0,,Dean! I'm sorry, Dean!
+Dialogue: 0,0:11:44.40,0:11:46.99,Main - Top,Miss Zhao,0,0,0,,Forgive me, I won't do it again!
+Dialogue: 0,0:11:45.16,0:11:49.02,Main,Dean,0,0,0,,Cyan, if anyone else here tries \Nto harass or use you,
+Dialogue: 0,0:11:49.02,0:11:51.11,Main,Dean,0,0,0,,you can tell me directly. Got it?
+Dialogue: 0,0:12:15.13,0:12:17.56,Main,Miss Zhao,0,0,0,,This charm has been blessed by her.
+Dialogue: 0,0:12:17.56,0:12:19.79,Main,Miss Zhao,0,0,0,,Keep it on you for good luck!
+Dialogue: 0,0:12:19.79,0:12:22.36,Main,Customer A,0,0,0,,That's great! How much?
+Dialogue: 0,0:12:23.23,0:12:25.78,Main,Miss Zhao,0,0,0,,Blessings are free, of course!
+Dialogue: 0,0:12:26.54,0:12:30.20,Main,Dean,0,0,0,,I never thought that we would be \Nable to help so many people.
+Dialogue: 0,0:12:30.65,0:12:34.10,Main,Customer B,0,0,0,,This is great! Please help \Nme pass my exams. Go, me!
+Dialogue: 0,0:12:34.10,0:12:36.28,Main,Customer C,0,0,0,,I'll definitely make the \Nspring tryouts next year!
+Dialogue: 0,0:12:38.18,0:12:40.03,Main,Dean,0,0,0,,Look at their genuine smiles...
+Dialogue: 0,0:12:41.19,0:12:43.73,Main,Dean,0,0,0,,It's all because of the \Nhope they received from us.
+Dialogue: 0,0:12:45.64,0:12:49.47,Main,Dean,0,0,0,,Thank you, Cyan. \NFor all you've brought to everyone.
+Dialogue: 0,0:12:50.79,0:12:52.56,Main,Kids,0,0,0,,You cheated! Redo!
+Dialogue: 0,0:12:52.56,0:12:54.56,Main,Kids,0,0,0,,You said it was a best of three.
+Dialogue: 0,0:12:54.56,0:12:56.69,Main,Kids,0,0,0,,You lost, so it's my turn to be king.
+Dialogue: 0,0:12:56.69,0:12:58.40,Main,Kids,0,0,0,,No, it's my turn!
+Dialogue: 0,0:12:59.45,0:13:01.13,Main,Kids,0,0,0,,Forget it. I'm not playing anymore.
+Dialogue: 0,0:13:01.13,0:13:02.23,Main,Kids,0,0,0,,Fine!
+Dialogue: 0,0:13:27.23,0:13:30.04,Italics - Top,Queen,0,0,0,,Twenty-eight years have passed\Nsince the Downfall incident.
+Dialogue: 0,0:13:30.77,0:13:35.09,Italics - Top,Queen,0,0,0,,In those twenty-eight years, though we've all\Nreceived protection from these so-called heroes,
+Dialogue: 0,0:13:35.09,0:13:37.54,Italics - Top,Queen,0,0,0,,we've also been exposed\Nto the heroes' conflicts.
+Dialogue: 0,0:13:37.54,0:13:39.92,Italics - Top,Queen,0,0,0,,We've even suffered disasters\Nbrought about by those conflicts.
+Dialogue: 0,0:13:41.03,0:13:44.13,Italics - Top,Queen,0,0,0,,Though the Commission has attempted\Nall manner of regulations,
+Dialogue: 0,0:13:44.13,0:13:46.06,Italics - Top,Queen,0,0,0,,They've amounted to drinking\Npoison to quench thirst.
+Dialogue: 0,0:13:45.32,0:13:46.06,Main,Luo,0,0,0,,Sit.
+Dialogue: 0,0:13:46.47,0:13:50.11,Italics - Top,Queen,0,0,0,,And that is because that which creates\Nheroes is each and every living person,
+Dialogue: 0,0:13:50.11,0:13:53.32,Italics - Top,Queen,0,0,0,,and the will of people cannot be defined.
+Dialogue: 0,0:13:53.89,0:13:57.62,Italics - Top,Queen,0,0,0,,Only through correct guidance can\Nwe truly achieve better order.
+Dialogue: 0,0:13:57.62,0:14:00.58,Italics - Top,Queen,0,0,0,,That is why I want to become X.
+Dialogue: 0,0:14:00.87,0:14:03.08,Italics - Top,Queen,0,0,0,,I believe that I have\Nthe ability to create order.
+Dialogue: 0,0:14:03.98,0:14:07.15,Italics - Top,Queen,0,0,0,,I also believe that I can use this\Npower to reach for the top.
+Dialogue: 0,0:14:05.04,0:14:08.07,Main,Cyan,0,0,0,,Who's talking on the radio?
+Dialogue: 0,0:14:07.15,0:14:09.67,Italics - Top,Queen,0,0,0,,And when that time comes,\NI will overturn the Trust Value system,
+Dialogue: 0,0:14:09.67,0:14:12.90,Italics - Top,Queen,0,0,0,,and create the world's order anew.
+Dialogue: 0,0:14:09.67,0:14:12.90,Main,Luo,0,0,0,,An older girl who says she \Nwants to change the world.
+Dialogue: 0,0:14:12.90,0:14:15.96,Italics - Top,Queen,0,0,0,,Disorder will only bring\Nthe world into chaos.
+Dialogue: 0,0:14:15.96,0:14:18.08,Sign_Basic,Text,0,0,0,,{\pos(230,214)\c&H4F4948&\fs6\an1\3c&HFFFFFF&\shad0\b1\fax-.2}Become X!! Establish new rules! The crowned being will become the queen of the new world?!
+Dialogue: 0,0:14:15.96,0:14:20.45,Italics - Top,Queen,0,0,0,,And I will become a hero\Nwho can bring order to the world!
+Dialogue: 0,0:14:24.77,0:14:28.89,Main,Liu Zhen,0,0,0,,Good for you. You turned the graduation \Nceremony into your personal speech.
+Dialogue: 0,0:14:30.13,0:14:34.19,Main,Liu Zhen,0,0,0,,Well, either way, you've already become \Nthe center of everyone's attention.
+Dialogue: 0,0:14:34.63,0:14:37.33,Main,Queen,0,0,0,,If I'm going to become X at the \Ntop of the Hero rankings,
+Dialogue: 0,0:14:37.33,0:14:40.44,Main,Queen,0,0,0,,then being the center of attention \Nis going to be a regular occurrence.
+Dialogue: 0,0:14:40.44,0:14:44.54,Main,Liu Zhen,0,0,0,,I know that we've been strict on you, \Nand you've never disappointed us,
+Dialogue: 0,0:14:44.54,0:14:46.03,Main,Liu Zhen,0,0,0,,but you have to remember...
+Dialogue: 0,0:14:46.03,0:14:48.14,Main,Liu Zhen,0,0,0,,to rein in your ego at the right times.
+Dialogue: 0,0:14:49.53,0:14:51.53,Main,Liu Zhen,0,0,0,,All right, let's get back on topic.
+Dialogue: 0,0:14:51.53,0:14:53.61,Main,Liu Zhen,0,0,0,,I've already settled this with Micky.
+Dialogue: 0,0:14:53.61,0:14:57.34,Main,Liu Zhen,0,0,0,,You're going to sign a contract with \NDOS first, and once you turn 18—
+Dialogue: 0,0:14:57.34,0:15:00.28,Main,Queen,0,0,0,,Dad. I'm not starting at 18.
+Dialogue: 0,0:15:00.28,0:15:02.89,Main,Queen,0,0,0,,I want to be in the top 10 by then.
+Dialogue: 0,0:15:03.75,0:15:07.26,Italics,News,0,0,0,,The previous season's top-ranking hero \Ncouple, Mr. Matchstick and Ms. Blazing Fire,
+Dialogue: 0,0:15:07.26,0:15:09.32,Italics,News,0,0,0,,have been implicated in a scandal.
+Dialogue: 0,0:15:09.32,0:15:11.13,Italics,News,0,0,0,,The hero rankings will be shuffled again.
+Dialogue: 0,0:15:09.90,0:15:13.61,Sign_Basic,Text,0,0,0,,{\c&H4F4948&\fs6\an1\3c&HFFFFFF&\shad0\b1\pos(230,214)\fax-.2}Hero rankings shuffled once again, an era of hero conflict is among us!
+Dialogue: 0,0:15:11.13,0:15:13.61,Italics,News,0,0,0,,It looks like another era full \Nof heroes is about to begin.
+Dialogue: 0,0:15:20.33,0:15:23.73,Main,Luo,0,0,0,,Huh? I just noticed, but why are \Nyou dressed so strangely?
+Dialogue: 0,0:15:24.16,0:15:28.61,Main,Cyan,0,0,0,,Strange? This is what I must \Nwear for singing blessings.
+Dialogue: 0,0:15:29.30,0:15:33.85,Main,Luo,0,0,0,,Oh, so you're the one\Nthey call the "Sacred Maiden"!
+Dialogue: 0,0:15:36.10,0:15:38.98,Main,Cyan,0,0,0,,Oh, right. I don't think \NI've ever seen you before.
+Dialogue: 0,0:15:38.98,0:15:40.30,Main,Cyan,0,0,0,,Are you new here?
+Dialogue: 0,0:15:41.38,0:15:44.06,Main,Luo,0,0,0,,I just got transferred here \Nfrom another orphanage.
+Dialogue: 0,0:15:44.06,0:15:47.02,Main,Luo,0,0,0,,I'll tell you another secret.
+Dialogue: 0,0:15:47.35,0:15:49.69,Main,Luo,0,0,0,,I'm the infamous...
+Dialogue: 0,0:15:49.69,0:15:50.82,Main,Luo,0,0,0,,Calamity.
+Dialogue: 0,0:15:54.20,0:15:55.18,Main,Miss Zhao,0,0,0,,Dean!
+Dialogue: 0,0:15:55.18,0:15:57.85,Main,Miss Zhao,0,0,0,,How could you agree to take him in?
+Dialogue: 0,0:15:57.85,0:16:00.00,Main,Miss Zhao,0,0,0,,He's the infamous bad luck kid!
+Dialogue: 0,0:16:00.00,0:16:03.78,Main,Miss Zhao,0,0,0,,Everywhere he's been ended \Nup with terrible luck!
+Dialogue: 0,0:16:03.78,0:16:06.25,Main,Miss Zhao,0,0,0,,Fires, closures...
+Dialogue: 0,0:16:06.25,0:16:09.94,Main,Miss Zhao,0,0,0,,One orphanage even got flooded by a ditch!
+Dialogue: 0,0:16:09.94,0:16:12.53,Main,Miss Zhao,0,0,0,,Dean, are you listening to me?
+Dialogue: 0,0:16:11.54,0:16:12.53,Main,Dean,0,0,0,,Enough.
+Dialogue: 0,0:16:13.82,0:16:17.32,Main,Dean,0,0,0,,Miss Zhao, if I were afraid of trouble, \Nwhy would I operate this orphanage?
+Dialogue: 0,0:16:18.01,0:16:20.04,Main,Dean,0,0,0,,Furthermore, we've already \Nbecome the sacred hope
+Dialogue: 0,0:16:20.04,0:16:22.51,Main,Dean,0,0,0,,in the hearts of many people \Nthrough our years of hard work.
+Dialogue: 0,0:16:22.96,0:16:23.87,Main,Dean,0,0,0,,You must remember—
+Dialogue: 0,0:16:23.87,0:16:27.35,Main,Dean,0,0,0,,We must treat every child equally, \Nwith the kindness we use to do good.
+Dialogue: 0,0:16:27.79,0:16:30.23,Main,Dean,0,0,0,,Go. Take these documents with you.
+Dialogue: 0,0:16:36.41,0:16:38.56,Main,Luo,0,0,0,,What, another six?
+Dialogue: 0,0:16:38.56,0:16:41.70,Main,Luo,0,0,0,,I don't believe in this luck. \NI can't beat you at any game!
+Dialogue: 0,0:16:41.70,0:16:43.78,Main,Cyan,0,0,0,,Do you want to try something else?
+Dialogue: 0,0:16:44.02,0:16:47.03,Main,Luo,0,0,0,,Why are you so lucky anyway?
+Dialogue: 0,0:16:49.37,0:16:51.61,Main,Cyan,0,0,0,,I don't know, either.
+Dialogue: 0,0:16:52.60,0:16:54.15,Main,Luo,0,0,0,,Here, give me your hand.
+Dialogue: 0,0:16:57.13,0:16:59.17,Main,Luo,0,0,0,,I heard from the people \Nat my previous orphanage
+Dialogue: 0,0:16:59.17,0:17:01.20,Main,Luo,0,0,0,,that the bigger the number on your wrist,
+Dialogue: 0,0:17:01.20,0:17:03.30,Main,Luo,0,0,0,,the stronger your ability will be.
+Dialogue: 0,0:17:07.40,0:17:09.36,Main,Luo,0,0,0,,Whoa! Your number's huge!
+Dialogue: 0,0:17:09.36,0:17:10.88,Main,Luo,0,0,0,,No wonder you have the power of good luck!
+Dialogue: 0,0:17:10.88,0:17:13.53,Main,Luo,0,0,0,,How did you get a number like this? Tell me!
+Dialogue: 0,0:17:13.53,0:17:16.61,Main,Cyan,0,0,0,,I don't know, either. \NI've had it since I was little.
+Dialogue: 0,0:17:18.78,0:17:20.20,Main,Luo,0,0,0,,Look, I have a number, too!
+Dialogue: 0,0:17:23.23,0:17:28.57,Main,Luo,0,0,0,,I only have double digits, but this \Nshows that I have a special power, too.
+Dialogue: 0,0:17:29.50,0:17:32.86,Main,Cyan,0,0,0,,But why does yours only have two digits?
+Dialogue: 0,0:17:33.14,0:17:35.34,Main,Luo,0,0,0,,Maybe it's different for boys and girls.
+Dialogue: 0,0:17:35.34,0:17:37.66,Main,Luo,0,0,0,,When I'm older, I'll make my number bigger.
+Dialogue: 0,0:17:37.66,0:17:39.34,Main,Luo,0,0,0,,And then, I can become a hero!
+Dialogue: 0,0:17:39.85,0:17:42.61,Main,Cyan,0,0,0,,The dean said that to me before, too.
+Dialogue: 0,0:17:42.61,0:17:46.85,Main,Cyan,0,0,0,,He said I'm just like a hero \Nright now, using my good luck...
+Dialogue: 0,0:17:46.85,0:17:48.87,Main,Cyan,0,0,0,,Bringing people hope.
+Dialogue: 0,0:17:49.38,0:17:53.39,Main,Cyan,0,0,0,,But I don't understand why it has to be me.
+Dialogue: 0,0:17:53.39,0:17:55.61,Main,Cyan,0,0,0,,I don't want to be a hero.
+Dialogue: 0,0:17:55.86,0:17:59.16,Main,Cyan,0,0,0,,I want to have friends to play with.
+Dialogue: 0,0:17:59.16,0:18:00.85,Main,Cyan,0,0,0,,I want to wear the clothes I like.
+Dialogue: 0,0:18:00.85,0:18:02.53,Main,Cyan,0,0,0,,I want to be happy every day...
+Dialogue: 0,0:18:03.12,0:18:05.95,Flashback,Dean,0,0,0,,Cyan, your hair color is too bright.
+Dialogue: 0,0:18:05.95,0:18:09.11,Flashback,Dean,0,0,0,,You'll need to wear all white in \Norder to calm people's hearts.
+Dialogue: 0,0:18:10.30,0:18:12.82,Flashback,Dean,0,0,0,,You can sing better. Try again.
+Dialogue: 0,0:18:13.40,0:18:17.56,Flashback,Dean,0,0,0,,From today onwards, Cyan will \Nbe our orphanage's sacred idol.
+Dialogue: 0,0:18:18.70,0:18:21.41,Main,Cyan,0,0,0,,I want to be a normal person \Nwho's allowed to make mistakes.
+Dialogue: 0,0:18:25.42,0:18:26.89,Main,Luo,0,0,0,,Come with me!
+Dialogue: 0,0:18:28.51,0:18:29.92,Main,Cyan,0,0,0,,Where are we going?
+Dialogue: 0,0:18:41.85,0:18:43.64,Main,Luo,0,0,0,,Here, use this.
+Dialogue: 0,0:18:45.80,0:18:48.19,Main,Luo,0,0,0,,Use this to break the \Ncurse of your good luck.
+Dialogue: 0,0:18:49.24,0:18:50.11,Main,Luo,0,0,0,,Close your eyes.
+Dialogue: 0,0:18:59.37,0:19:01.19,Main,Miss Zhao,0,0,0,,Why are you late today?
+Dialogue: 0,0:19:02.97,0:19:06.18,Main,Cyan,0,0,0,,I'm sorry. I'm a bit nervous \Nfrom preparing the new song.
+Dialogue: 0,0:19:14.89,0:19:19.36,Main,Miss Zhao,0,0,0,,Dean, Cyan has arrived. \NShe's even prepared a new song today.
+Dialogue: 0,0:21:49.07,0:21:52.40,Main,People,0,0,0,,What's going on? Why does the \NSacred Maiden look like that?
+Dialogue: 0,0:21:52.40,0:21:54.05,Main,People,0,0,0,,Will our wishes still be granted?
+Dialogue: 0,0:21:54.05,0:21:56.24,Main,Dean,0,0,0,,Stop this farce! Quickly!
+Dialogue: 0,0:21:56.24,0:21:56.97,Main,Miss Zhao,0,0,0,,Okay, okay.
+Dialogue: 0,0:22:13.64,0:22:18.40,Flashback,Luo,0,0,0,,Use this to break the \Ncurse of your good luck.
+Dialogue: 0,0:22:19.26,0:22:20.41,Flashback,Luo,0,0,0,,Close your eyes.
+Dialogue: 0,0:22:22.61,0:22:24.57,Flashback,Luo,0,0,0,,And then turn around slowly.
+Dialogue: 0,0:22:24.57,0:22:27.00,Flashback,Luo,0,0,0,,There's a red dot in front of you.
+Dialogue: 0,0:22:27.38,0:22:31.46,Flashback,Luo,0,0,0,,If you're really that lucky, \Nthen you're going to hit it, bulls-eye.
+Dialogue: 0,0:22:33.84,0:22:34.74,Flashback,Luo,0,0,0,,Three.
+Dialogue: 0,0:22:36.02,0:22:36.71,Flashback,Luo,0,0,0,,Two.
+Dialogue: 0,0:22:38.26,0:22:39.02,Flashback,Luo,0,0,0,,One.
+Dialogue: 0,0:22:59.53,0:23:00.36,Flashback,Cyan,0,0,0,,This is...?
+Dialogue: 0,0:23:04.04,0:23:08.32,Flashback,Luo,0,0,0,,See? Even good luck isn't always perfect.
+Dialogue: 0,0:23:14.88,0:23:16.05,Main,Boy A,0,0,0,,Here!
+Dialogue: 0,0:23:17.47,0:23:18.34,Main,Boy A,0,0,0,,Here!
+Dialogue: 0,0:23:18.71,0:23:21.41,Main,Boy A,0,0,0,,Hurry! Hurry up! Quickly!
+Dialogue: 0,0:23:26.19,0:23:28.54,Main,Dean,0,0,0,,My dream of wanting to help more people,
+Dialogue: 0,0:23:29.17,0:23:31.13,Main,Dean,0,0,0,,of wanting to be a hero...
+Dialogue: 0,0:23:31.76,0:23:33.61,Main,Dean,0,0,0,,will not be shattered!
+Dialogue: 0,0:23:34.66,0:23:37.95,Main,Dean,0,0,0,,Cyan, don't even think about leaving me.
+
+ 

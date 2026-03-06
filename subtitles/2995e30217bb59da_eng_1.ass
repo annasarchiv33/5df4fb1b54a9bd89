@@ -1,0 +1,534 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:07.06,0:00:08.31,Default,,0,0,0,,{\b1}[plane explodes]{\b0}
+Dialogue: 1,0:00:08.35,0:00:10.14,Default,,0,0,0,,{\b1}[MALE ANCHOR 1]\NAt 9:26 this morning,{\b0}
+Dialogue: 1,0:00:10.19,0:00:12.81,Default,,0,0,0,,{\b1}a fully-occupied passenger jet\Ncrashed outside the city.{\b0}
+Dialogue: 1,0:00:12.86,0:00:14.32,Default,,0,0,0,,{\b1}[helicopter hovering]{\b0}
+Dialogue: 1,0:00:14.36,0:00:15.82,Default,,0,0,0,,{\b1}With the number\Nof active heroes in the world,{\b0}
+Dialogue: 1,0:00:15.86,0:00:17.90,Default,,0,0,0,,{\b1}this is\Nan unprecedented disaster.{\b0}
+Dialogue: 1,0:00:17.94,0:00:21.07,Default,,0,0,0,,{\b1}The Commission has deployed\Na special team to investigate.{\b0}
+Dialogue: 1,0:00:21.74,0:00:23.33,Default,,0,0,0,,{\b1}[REPORTER 1]\NWhat's going on down there?{\b0}
+Dialogue: 1,0:00:23.37,0:00:24.66,Default,,0,0,0,,{\b1}-[indistinct chatter]\N-Can you give us{\b0}
+Dialogue: 1,0:00:24.70,0:00:26.37,Default,,0,0,0,,{\b1}-any more details?\N-Please step back!{\b0}
+Dialogue: 1,0:00:26.41,0:00:27.75,Default,,0,0,0,,{\b1}-No questions at this time!\N-[indistinct chatter]{\b0}
+Dialogue: 1,0:00:27.79,0:00:28.79,Default,,0,0,0,,{\b1}[MALE RESCUER]\NYou know what to do.{\b0}
+Dialogue: 1,0:00:28.83,0:00:29.50,Default,,0,0,0,,{\b1}Head to your posts.{\b0}
+Dialogue: 1,0:00:29.54,0:00:31.83,Default,,0,0,0,,{\b1}[footfall]{\b0}
+Dialogue: 1,0:00:31.88,0:00:35.13,Default,,0,0,0,,{\b1}[birds chirping]{\b0}
+Dialogue: 1,0:00:36.42,0:00:37.71,Default,,0,0,0,,{\b1}Hmm.{\b0}
+Dialogue: 1,0:00:38.51,0:00:40.38,Default,,0,0,0,,{\b1}[LIU]\NI can't believe I got in.{\b0}
+Dialogue: 1,0:00:41.64,0:00:42.72,Default,,0,0,0,,{\b1}[camera clicks]{\b0}
+Dialogue: 1,0:00:42.76,0:00:46.10,Default,,0,0,0,,{\b1}[bird chirping]{\b0}
+Dialogue: 1,0:00:50.14,0:00:51.64,Default,,0,0,0,,{\b1}Planes shouldn't crash.{\b0}
+Dialogue: 1,0:00:51.90,0:00:53.27,Default,,0,0,0,,{\b1}Not in this era.{\b0}
+Dialogue: 1,0:00:53.81,0:00:57.03,Default,,0,0,0,,{\b1}[birds chirping]{\b0}
+Dialogue: 1,0:00:57.57,0:01:00.91,Default,,0,0,0,,{\b1}[Cyan crying]{\b0}
+Dialogue: 1,0:01:05.83,0:01:06.99,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:01:07.20,0:01:09.20,Default,,0,0,0,,{\b1}-[Cyan crying]\N-[gasps]{\b0}
+Dialogue: 1,0:01:09.25,0:01:12.33,Default,,0,0,0,,{\b1}[crying]{\b0}
+Dialogue: 1,0:01:12.75,0:01:14.12,Default,,0,0,0,,{\b1}[sniffles]{\b0}
+Dialogue: 1,0:02:45.17,0:02:48.10,Default,,0,0,0,,{\b1}[bell tolls]{\b0}
+Dialogue: 1,0:02:48.14,0:02:49.39,Default,,0,0,0,,{\b1}[boy 1 chuckles]{\b0}
+Dialogue: 1,0:02:50.26,0:02:51.93,Default,,0,0,0,,{\b1}[BOY 2]\NWatch this!{\b0}
+Dialogue: 1,0:02:53.31,0:02:55.44,Default,,0,0,0,,{\b1}[BOY 2] Hey!\NKick it this way!{\b0}
+Dialogue: 1,0:02:55.81,0:02:58.69,Default,,0,0,0,,{\b1}C'mon! We don't have all day,\Njust throw it!{\b0}
+Dialogue: 1,0:03:01.82,0:03:04.70,Default,,0,0,0,,{\b1}[boy 2 crying]{\b0}
+Dialogue: 1,0:03:05.95,0:03:07.11,Default,,0,0,0,,{\b1}[Liu exhales]{\b0}
+Dialogue: 1,0:03:07.16,0:03:08.91,Default,,0,0,0,,{\b1}-[door opens]\N-[DEAN] Liu Zhen.{\b0}
+Dialogue: 1,0:03:09.53,0:03:12.04,Default,,0,0,0,,{\b1}Let the children work out\Ntheir own problems.{\b0}
+Dialogue: 1,0:03:12.08,0:03:13.95,Default,,0,0,0,,{\b1}You worry far too much.{\b0}
+Dialogue: 1,0:03:14.91,0:03:17.37,Default,,0,0,0,,{\b1}Of course.\NThe dean would know.{\b0}
+Dialogue: 1,0:03:17.46,0:03:19.04,Default,,0,0,0,,{\b1}Look at you, all respectable.{\b0}
+Dialogue: 1,0:03:19.08,0:03:21.79,Default,,0,0,0,,{\b1}I must be, to earn a meeting\Nwith the great reporter.{\b0}
+Dialogue: 1,0:03:22.00,0:03:23.05,Default,,0,0,0,,{\b1}Oh, shut up.{\b0}
+Dialogue: 1,0:03:23.55,0:03:25.26,Default,,0,0,0,,{\b1}I haven't seen you\Nin almost a decade,{\b0}
+Dialogue: 1,0:03:25.30,0:03:27.18,Default,,0,0,0,,{\b1}don't flatter me to death\Nright away.{\b0}
+Dialogue: 1,0:03:27.22,0:03:28.51,Default,,0,0,0,,{\b1}[Dean chuckles]{\b0}
+Dialogue: 1,0:03:28.55,0:03:30.14,Default,,0,0,0,,{\b1}[DEAN]\NI'm not the one who started it.{\b0}
+Dialogue: 1,0:03:30.80,0:03:32.35,Default,,0,0,0,,{\b1}[LIU]\NI came here for a reason.{\b0}
+Dialogue: 1,0:03:33.01,0:03:34.81,Default,,0,0,0,,{\b1}I need to leave\Nthat little girl with you.{\b0}
+Dialogue: 1,0:03:35.02,0:03:36.73,Default,,0,0,0,,{\b1}[DEAN] Oh.\NI see.{\b0}
+Dialogue: 1,0:03:36.94,0:03:38.44,Default,,0,0,0,,{\b1}-Is she...?\N-[LIU] Yeah.{\b0}
+Dialogue: 1,0:03:38.73,0:03:39.90,Default,,0,0,0,,{\b1}An orphan.{\b0}
+Dialogue: 1,0:03:39.98,0:03:41.48,Default,,0,0,0,,{\b1}She's the only one\Nin her family{\b0}
+Dialogue: 1,0:03:41.52,0:03:42.94,Default,,0,0,0,,{\b1}who survived the disaster.{\b0}
+Dialogue: 1,0:03:43.19,0:03:45.28,Default,,0,0,0,,{\b1}What do you mean\Nby the disaster?{\b0}
+Dialogue: 1,0:03:45.36,0:03:46.74,Default,,0,0,0,,{\b1}Not the plane crash?{\b0}
+Dialogue: 1,0:03:46.90,0:03:48.32,Default,,0,0,0,,{\b1}There were no survivors.{\b0}
+Dialogue: 1,0:03:48.49,0:03:49.91,Default,,0,0,0,,{\b1}Shh!{\b0}
+Dialogue: 1,0:03:50.82,0:03:52.87,Default,,0,0,0,,{\b1}I managed to sneak her\Nout of the wreckage.{\b0}
+Dialogue: 1,0:03:52.91,0:03:54.08,Default,,0,0,0,,{\b1}Nobody else saw her.{\b0}
+Dialogue: 1,0:03:54.29,0:03:55.87,Default,,0,0,0,,{\b1}[DEAN]\NWhy would you do that?{\b0}
+Dialogue: 1,0:03:56.08,0:03:57.79,Default,,0,0,0,,{\b1}That crash was too suspicious.{\b0}
+Dialogue: 1,0:03:57.92,0:03:59.92,Default,,0,0,0,,{\b1}Whoever buried\Nthe scandal behind it,{\b0}
+Dialogue: 1,0:04:00.58,0:04:02.75,Default,,0,0,0,,{\b1}she might be their next victim.{\b0}
+Dialogue: 1,0:04:03.88,0:04:06.26,Default,,0,0,0,,{\b1}So it's called...\NGreat.{\b0}
+Dialogue: 1,0:04:06.30,0:04:09.26,Default,,0,0,0,,{\b1}"Behind the Disaster\Nand The Heroes' Failure."{\b0}
+Dialogue: 1,0:04:09.80,0:04:11.14,Default,,0,0,0,,{\b1}I said, "Hey."{\b0}
+Dialogue: 1,0:04:11.18,0:04:12.51,Default,,0,0,0,,{\b1}"Report on the plane crash."{\b0}
+Dialogue: 1,0:04:12.55,0:04:15.06,Default,,0,0,0,,{\b1}And you heard\N"slander the heroes?"{\b0}
+Dialogue: 1,0:04:15.47,0:04:16.85,Default,,0,0,0,,{\b1}[breathes deeply]{\b0}
+Dialogue: 1,0:04:16.89,0:04:19.14,Default,,0,0,0,,{\b1}Not a single hero\Ntried to keep it in the air!{\b0}
+Dialogue: 1,0:04:19.39,0:04:20.85,Default,,0,0,0,,{\b1}We may not know\Nall the details,{\b0}
+Dialogue: 1,0:04:20.90,0:04:22.73,Default,,0,0,0,,{\b1}but people care about this!{\b0}
+Dialogue: 1,0:04:23.07,0:04:25.48,Default,,0,0,0,,{\b1}[EDITOR] Then teach them\Nto care in the right way!{\b0}
+Dialogue: 1,0:04:25.73,0:04:28.07,Default,,0,0,0,,{\b1}Widespread doubt\Nwould tank Trust Values,{\b0}
+Dialogue: 1,0:04:28.11,0:04:29.90,Default,,0,0,0,,{\b1}and there would be\Nfar worse disasters{\b0}
+Dialogue: 1,0:04:29.95,0:04:31.70,Default,,0,0,0,,{\b1}than a little plane crash!{\b0}
+Dialogue: 1,0:04:31.99,0:04:33.07,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:04:33.12,0:04:36.45,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:04:47.05,0:04:49.22,Default,,0,0,0,,{\b1}Those people trusted\Ntheir heroes with their lives,{\b0}
+Dialogue: 1,0:04:49.26,0:04:52.14,Default,,0,0,0,,{\b1}and they were abandoned\Nwhen they needed them the most!{\b0}
+Dialogue: 1,0:04:52.55,0:04:53.47,Default,,0,0,0,,{\b1}What?{\b0}
+Dialogue: 1,0:04:53.51,0:04:54.64,Default,,0,0,0,,{\b1}Do you hear yourself?{\b0}
+Dialogue: 1,0:04:54.68,0:04:56.06,Default,,0,0,0,,{\b1}"Abandoned?"{\b0}
+Dialogue: 1,0:04:56.10,0:04:57.51,Default,,0,0,0,,{\b1}Stop being so dramatic.{\b0}
+Dialogue: 1,0:04:57.56,0:04:59.85,Default,,0,0,0,,{\b1}The crash was\Nobviously an accident!{\b0}
+Dialogue: 1,0:05:00.19,0:05:02.06,Default,,0,0,0,,{\b1}Ugh!\NJust drop it, okay?{\b0}
+Dialogue: 1,0:05:02.10,0:05:03.31,Default,,0,0,0,,{\b1}I'm going to move you over{\b0}
+Dialogue: 1,0:05:03.35,0:05:05.23,Default,,0,0,0,,{\b1}to the food\Nand travel department.{\b0}
+Dialogue: 1,0:05:05.27,0:05:06.86,Default,,0,0,0,,{\b1}It's just a temporary transfer,{\b0}
+Dialogue: 1,0:05:06.90,0:05:08.74,Default,,0,0,0,,{\b1}but it should give you\Nsome much-needed time{\b0}
+Dialogue: 1,0:05:08.78,0:05:11.95,Default,,0,0,0,,{\b1}to cool down and think about\Nwhat it is you're doing here.{\b0}
+Dialogue: 1,0:05:12.86,0:05:14.16,Default,,0,0,0,,{\b1}No need.{\b0}
+Dialogue: 1,0:05:14.45,0:05:15.74,Default,,0,0,0,,{\b1}I resign.{\b0}
+Dialogue: 1,0:05:16.66,0:05:20.00,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:05:28.42,0:05:29.76,Default,,0,0,0,,{\b1}[breathes deeply]{\b0}
+Dialogue: 1,0:05:29.84,0:05:33.18,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:05:33.64,0:05:35.01,Default,,0,0,0,,{\b1}Uh-huh.{\b0}
+Dialogue: 1,0:05:37.35,0:05:38.97,Default,,0,0,0,,{\b1}[MALE SECURITY]\NHey, stop that!{\b0}
+Dialogue: 1,0:05:39.14,0:05:41.14,Default,,0,0,0,,{\b1}You don't have permission\Nto be spreading those here.{\b0}
+Dialogue: 1,0:05:41.31,0:05:42.85,Default,,0,0,0,,{\b1}-Sir! I'm talking to you!\N[ACTIVIST] Embrace fear!{\b0}
+Dialogue: 1,0:05:42.89,0:05:44.48,Default,,0,0,0,,{\b1}-Don't buy what they tell you!\N-Hey!{\b0}
+Dialogue: 1,0:05:44.52,0:05:46.19,Default,,0,0,0,,{\b1}The truth will reveal itself!{\b0}
+Dialogue: 1,0:05:46.23,0:05:47.48,Default,,0,0,0,,{\b1}-What do you think you're\Ndoing? -Grab him!{\b0}
+Dialogue: 1,0:05:47.52,0:05:49.65,Default,,0,0,0,,{\b1}-Get back here!\N-Embrace fear! The...{\b0}
+Dialogue: 1,0:05:49.69,0:05:51.65,Default,,0,0,0,,{\b1}[activist groans]{\b0}
+Dialogue: 1,0:05:51.70,0:05:52.99,Default,,0,0,0,,{\b1}[ACTIVIST]\NI'm not going to stop{\b0}
+Dialogue: 1,0:05:53.03,0:05:54.66,Default,,0,0,0,,{\b1}until they investigate\Nthe crash!{\b0}
+Dialogue: 1,0:05:54.70,0:05:55.91,Default,,0,0,0,,{\b1}Argh!{\b0}
+Dialogue: 1,0:05:55.95,0:05:57.49,Default,,0,0,0,,{\b1}All right,\Nthat's enough outta you!{\b0}
+Dialogue: 1,0:05:57.70,0:05:59.62,Default,,0,0,0,,{\b1}I have every right\Nto spread the truth!{\b0}
+Dialogue: 1,0:05:59.66,0:06:01.37,Default,,0,0,0,,{\b1}[groans]{\b0}
+Dialogue: 1,0:06:02.71,0:06:04.41,Default,,0,0,0,,{\b1}What did you mean by that?{\b0}
+Dialogue: 1,0:06:05.50,0:06:06.67,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:06:07.54,0:06:09.63,Default,,0,0,0,,{\b1}It was no accident!\NThey planned it!{\b0}
+Dialogue: 1,0:06:09.67,0:06:12.13,Default,,0,0,0,,{\b1}Someone set up the crash,\Nand killed those people!{\b0}
+Dialogue: 1,0:06:12.97,0:06:14.55,Default,,0,0,0,,{\b1}No, not that part.{\b0}
+Dialogue: 1,0:06:15.14,0:06:16.93,Default,,0,0,0,,{\b1}You said, "embrace fear."{\b0}
+Dialogue: 1,0:06:17.35,0:06:18.43,Default,,0,0,0,,{\b1}[exhales]{\b0}
+Dialogue: 1,0:06:18.93,0:06:20.64,Default,,0,0,0,,{\b1}You know the Aether Laboratory?{\b0}
+Dialogue: 1,0:06:20.68,0:06:21.81,Default,,0,0,0,,{\b1}Of course.{\b0}
+Dialogue: 1,0:06:22.31,0:06:24.31,Default,,0,0,0,,{\b1}C'mon.\NLet's walk and talk.{\b0}
+Dialogue: 1,0:06:25.44,0:06:26.48,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:06:26.60,0:06:27.98,Default,,0,0,0,,{\b1}[DEAN]\NLiu Zhen.{\b0}
+Dialogue: 1,0:06:28.82,0:06:30.07,Default,,0,0,0,,{\b1}Oh, Great Reporter?{\b0}
+Dialogue: 1,0:06:30.15,0:06:31.24,Default,,0,0,0,,{\b1}Huh?{\b0}
+Dialogue: 1,0:06:31.28,0:06:33.15,Default,,0,0,0,,{\b1}Oh, sorry, guess I zoned out.{\b0}
+Dialogue: 1,0:06:33.24,0:06:34.40,Default,,0,0,0,,{\b1}[Dean exhales]{\b0}
+Dialogue: 1,0:06:34.61,0:06:36.07,Default,,0,0,0,,{\b1}[DEAN]\NSeeing you so out of it{\b0}
+Dialogue: 1,0:06:36.11,0:06:38.37,Default,,0,0,0,,{\b1}tells me how bad\Nthis situation really is.{\b0}
+Dialogue: 1,0:06:38.87,0:06:40.91,Default,,0,0,0,,{\b1}[LIU] I've thought through\Nevery single option.{\b0}
+Dialogue: 1,0:06:41.29,0:06:43.87,Default,,0,0,0,,{\b1}I decided she's got\Nthe best shot at a happy life{\b0}
+Dialogue: 1,0:06:43.91,0:06:45.33,Default,,0,0,0,,{\b1}if I leave her here with you.{\b0}
+Dialogue: 1,0:06:45.66,0:06:47.17,Default,,0,0,0,,{\b1}Well, I'm flattered.{\b0}
+Dialogue: 1,0:06:47.38,0:06:49.04,Default,,0,0,0,,{\b1}Yes, she'll be happy here.{\b0}
+Dialogue: 1,0:06:49.34,0:06:51.59,Default,,0,0,0,,{\b1}I built this place\Nfor kids like her.{\b0}
+Dialogue: 1,0:06:51.96,0:06:53.67,Default,,0,0,0,,{\b1}Hmm.\NHow noble.{\b0}
+Dialogue: 1,0:06:53.71,0:06:55.72,Default,,0,0,0,,{\b1}-You're a real-life hero.\N-Hey.{\b0}
+Dialogue: 1,0:06:56.09,0:06:58.55,Default,,0,0,0,,{\b1}No more, please.\NSpare me this round.{\b0}
+Dialogue: 1,0:06:58.68,0:06:59.89,Default,,0,0,0,,{\b1}Huh?{\b0}
+Dialogue: 1,0:07:00.01,0:07:02.39,Default,,0,0,0,,{\b1}[indistinct chatter]{\b0}
+Dialogue: 1,0:07:02.43,0:07:05.06,Default,,0,0,0,,{\b1}Well, if our newest friend\Ndoesn't mind it.{\b0}
+Dialogue: 1,0:07:05.19,0:07:06.52,Default,,0,0,0,,{\b1}Let's do...{\b0}
+Dialogue: 1,0:07:07.85,0:07:09.90,Default,,0,0,0,,{\b1}Which hand is\Nholding the candy?{\b0}
+Dialogue: 1,0:07:09.94,0:07:11.02,Default,,0,0,0,,{\b1}Uh.{\b0}
+Dialogue: 1,0:07:11.15,0:07:13.07,Default,,0,0,0,,{\b1}Hey,\Nif you get this right, too,{\b0}
+Dialogue: 1,0:07:13.11,0:07:15.15,Default,,0,0,0,,{\b1}that'll make it ten in a row!{\b0}
+Dialogue: 1,0:07:16.32,0:07:17.61,Default,,0,0,0,,{\b1}[BOY 2]\NYou've got this!{\b0}
+Dialogue: 1,0:07:17.78,0:07:19.07,Default,,0,0,0,,{\b1}Guess, guess!{\b0}
+Dialogue: 1,0:07:19.12,0:07:20.82,Default,,0,0,0,,{\b1}[bird chirping]{\b0}
+Dialogue: 1,0:07:20.87,0:07:22.03,Default,,0,0,0,,{\b1}[CYAN]\NHmm.{\b0}
+Dialogue: 1,0:07:22.08,0:07:24.20,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:07:24.25,0:07:25.33,Default,,0,0,0,,{\b1}Hm?{\b0}
+Dialogue: 1,0:07:25.37,0:07:27.87,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:07:27.92,0:07:29.08,Default,,0,0,0,,{\b1}Hm.{\b0}
+Dialogue: 1,0:07:29.13,0:07:30.96,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:07:31.00,0:07:32.38,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:07:34.96,0:07:36.34,Default,,0,0,0,,{\b1}Uh.{\b0}
+Dialogue: 1,0:07:37.13,0:07:38.22,Default,,0,0,0,,{\b1}This one.{\b0}
+Dialogue: 1,0:07:38.26,0:07:39.51,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:07:39.55,0:07:42.89,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:07:44.77,0:07:47.52,Default,,0,0,0,,{\b1}-Whoa. Do you think she's\Nmagic? -No way! That's so cool!{\b0}
+Dialogue: 1,0:07:47.56,0:07:49.94,Default,,0,0,0,,{\b1}-You aren't helping her,\Nare you, Miss Zhao? -[chuckles]{\b0}
+Dialogue: 1,0:07:49.98,0:07:51.77,Default,,0,0,0,,{\b1}[BOY 2] I don't believe it!\NGo again!{\b0}
+Dialogue: 1,0:07:52.02,0:07:54.02,Default,,0,0,0,,{\b1}Luck's on her side, huh?{\b0}
+Dialogue: 1,0:07:54.48,0:07:55.65,Default,,0,0,0,,{\b1}[chuckles softly]{\b0}
+Dialogue: 1,0:07:56.11,0:07:57.70,Default,,0,0,0,,{\b1}Fate left her all alone.{\b0}
+Dialogue: 1,0:07:57.82,0:07:58.82,Default,,0,0,0,,{\b1}Is that luck?{\b0}
+Dialogue: 1,0:07:58.86,0:08:00.74,Default,,0,0,0,,{\b1}Wait.\NWhat is her name?{\b0}
+Dialogue: 1,0:08:00.78,0:08:02.49,Default,,0,0,0,,{\b1}[birds chirping]{\b0}
+Dialogue: 1,0:08:02.62,0:08:03.91,Default,,0,0,0,,{\b1}No clue.{\b0}
+Dialogue: 1,0:08:04.16,0:08:05.49,Default,,0,0,0,,{\b1}Maybe...{\b0}
+Dialogue: 1,0:08:05.91,0:08:07.46,Default,,0,0,0,,{\b1}Cyan would fit.{\b0}
+Dialogue: 1,0:08:09.71,0:08:12.58,Default,,0,0,0,,{\b1}[BOY 2] Ta-da!\NVictory is mine!{\b0}
+Dialogue: 1,0:08:12.75,0:08:14.21,Default,,0,0,0,,{\b1}Cyan helped me out.{\b0}
+Dialogue: 1,0:08:14.25,0:08:17.42,Default,,0,0,0,,{\b1}With her luck on my side,\NI pulled a golden SSR!{\b0}
+Dialogue: 1,0:08:18.22,0:08:19.72,Default,,0,0,0,,{\b1}I want one, too.{\b0}
+Dialogue: 1,0:08:20.51,0:08:21.93,Default,,0,0,0,,{\b1}Where'd Cyan go?{\b0}
+Dialogue: 1,0:08:23.22,0:08:24.56,Default,,0,0,0,,{\b1}[BOY 1]\NC'mon, Cyan!{\b0}
+Dialogue: 1,0:08:24.60,0:08:26.43,Default,,0,0,0,,{\b1}Give us some of your luck!\NPlease?{\b0}
+Dialogue: 1,0:08:26.47,0:08:27.98,Default,,0,0,0,,{\b1}-[whimpering]\N-[indistinct chatter]{\b0}
+Dialogue: 1,0:08:28.48,0:08:31.60,Default,,0,0,0,,{\b1}[indistinct chatter]{\b0}
+Dialogue: 1,0:08:32.94,0:08:36.28,Default,,0,0,0,,{\b1}What do you think you're doing\Nbullying that precious angel?{\b0}
+Dialogue: 1,0:08:36.32,0:08:38.57,Default,,0,0,0,,{\b1}Leave her alone!{\b0}
+Dialogue: 1,0:08:38.61,0:08:40.11,Default,,0,0,0,,{\b1}[kids scream]{\b0}
+Dialogue: 1,0:08:40.15,0:08:41.70,Default,,0,0,0,,{\b1}I'm glad you're all right.{\b0}
+Dialogue: 1,0:08:41.82,0:08:44.16,Default,,0,0,0,,{\b1}Those rascals should know\Nbetter than to pick on you.{\b0}
+Dialogue: 1,0:08:44.20,0:08:47.08,Default,,0,0,0,,{\b1}Have no fear,\Nfor Miss Zhao is here!{\b0}
+Dialogue: 1,0:08:47.45,0:08:49.08,Default,,0,0,0,,{\b1}Hm.\NNo fear.{\b0}
+Dialogue: 1,0:08:49.37,0:08:50.91,Default,,0,0,0,,{\b1}[ZHAO]\NHey...Cyan.{\b0}
+Dialogue: 1,0:08:50.96,0:08:53.13,Default,,0,0,0,,{\b1}Do you want to\Ndraw a picture with me?{\b0}
+Dialogue: 1,0:08:53.21,0:08:54.71,Default,,0,0,0,,{\b1}I have some paper\Nand was thinking{\b0}
+Dialogue: 1,0:08:54.75,0:08:56.46,Default,,0,0,0,,{\b1}we could make a treasure map!{\b0}
+Dialogue: 1,0:08:56.80,0:08:59.47,Default,,0,0,0,,{\b1}Pick a spot, and draw an X.{\b0}
+Dialogue: 1,0:08:59.51,0:09:00.97,Default,,0,0,0,,{\b1}Choose carefully.{\b0}
+Dialogue: 1,0:09:01.01,0:09:03.18,Default,,0,0,0,,{\b1}Really try to feel\Nwhere the treasure is buried.{\b0}
+Dialogue: 1,0:09:03.22,0:09:04.85,Default,,0,0,0,,{\b1}You'll do great!{\b0}
+Dialogue: 1,0:09:04.89,0:09:06.60,Default,,0,0,0,,{\b1}Don't be nervous, come on now.\NJust go with your gut, dear.{\b0}
+Dialogue: 1,0:09:06.64,0:09:08.85,Default,,0,0,0,,{\b1}I have faith in you,\Ngo on, sweetie!{\b0}
+Dialogue: 1,0:09:08.89,0:09:11.31,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:09:11.35,0:09:12.60,Default,,0,0,0,,{\b1}[scribbles]{\b0}
+Dialogue: 1,0:09:13.48,0:09:15.61,Default,,0,0,0,,{\b1}My husband's been as bald\Nas a cue ball{\b0}
+Dialogue: 1,0:09:15.65,0:09:16.86,Default,,0,0,0,,{\b1}for over ten years,{\b0}
+Dialogue: 1,0:09:16.90,0:09:18.11,Default,,0,0,0,,{\b1}and he started\Ngrowing hair again!{\b0}
+Dialogue: 1,0:09:18.15,0:09:19.44,Default,,0,0,0,,{\b1}It's a miracle!{\b0}
+Dialogue: 1,0:09:19.49,0:09:21.36,Default,,0,0,0,,{\b1}Our whole lives changed\Nwhen we moved.{\b0}
+Dialogue: 1,0:09:21.40,0:09:24.12,Default,,0,0,0,,{\b1}I'm sleeping the best\NI've slept in years.{\b0}
+Dialogue: 1,0:09:24.28,0:09:26.20,Default,,0,0,0,,{\b1}What do you think,\Ndon't I look younger?{\b0}
+Dialogue: 1,0:09:26.24,0:09:28.58,Default,,0,0,0,,{\b1}So, Cyan picked a random\Nnew neighborhood for you.{\b0}
+Dialogue: 1,0:09:28.62,0:09:31.21,Default,,0,0,0,,{\b1}And suddenly, your luck has\Nbeen better than ever before?{\b0}
+Dialogue: 1,0:09:31.25,0:09:32.75,Default,,0,0,0,,{\b1}[ZHAO]\NI swear.{\b0}
+Dialogue: 1,0:09:32.79,0:09:34.17,Default,,0,0,0,,{\b1}Before that little blessing\Ncame into my life,{\b0}
+Dialogue: 1,0:09:34.21,0:09:36.13,Default,,0,0,0,,{\b1}I thought my marriage was over!{\b0}
+Dialogue: 1,0:09:36.59,0:09:38.26,Default,,0,0,0,,{\b1}[QIAN]\NHey, Cyan.{\b0}
+Dialogue: 1,0:09:38.96,0:09:41.42,Default,,0,0,0,,{\b1}I got this especially for you.{\b0}
+Dialogue: 1,0:09:45.05,0:09:46.60,Default,,0,0,0,,{\b1}See?{\b0}
+Dialogue: 1,0:09:46.64,0:09:48.97,Default,,0,0,0,,{\b1}Each boy is printed on\Na yummy piece of chocolate!{\b0}
+Dialogue: 1,0:09:50.18,0:09:52.02,Default,,0,0,0,,{\b1}Eat whichever one\Nyou want, okay?{\b0}
+Dialogue: 1,0:09:52.06,0:09:55.02,Default,,0,0,0,,{\b1}And don't worry, I had them\Nuse special edible ink.{\b0}
+Dialogue: 1,0:09:55.06,0:09:56.86,Default,,0,0,0,,{\b1}Just choose a picture\Nand you can try!{\b0}
+Dialogue: 1,0:09:56.90,0:09:59.15,Default,,0,0,0,,{\b1}[EMPLOYEE 1]\NQian is gone, she totally quit!{\b0}
+Dialogue: 1,0:09:59.48,0:10:01.32,Default,,0,0,0,,{\b1}[EMPLOYEE 2] Yeah.\NBecause she's getting married!{\b0}
+Dialogue: 1,0:10:01.36,0:10:03.74,Default,,0,0,0,,{\b1}Apparently, her fiance\Nis crazy rich!{\b0}
+Dialogue: 1,0:10:03.78,0:10:05.53,Default,,0,0,0,,{\b1}He looks like\Na completely average guy,{\b0}
+Dialogue: 1,0:10:05.57,0:10:08.12,Default,,0,0,0,,{\b1}but I heard\Nhis dad's some big CEO!{\b0}
+Dialogue: 1,0:10:08.53,0:10:10.58,Default,,0,0,0,,{\b1}-Now she lives\Nin a huge mansion! -Wow!{\b0}
+Dialogue: 1,0:10:10.62,0:10:11.70,Default,,0,0,0,,{\b1}Lucky.{\b0}
+Dialogue: 1,0:10:11.75,0:10:13.04,Default,,0,0,0,,{\b1}Guess she chose the right boy.{\b0}
+Dialogue: 1,0:10:13.08,0:10:14.29,Default,,0,0,0,,{\b1}Y'know what they're saying.{\b0}
+Dialogue: 1,0:10:14.75,0:10:17.59,Default,,0,0,0,,{\b1}[ALL]\NThank our lucky Cyan star!{\b0}
+Dialogue: 1,0:10:18.29,0:10:20.00,Default,,0,0,0,,{\b1}Cyan!\NQuick,{\b0}
+Dialogue: 1,0:10:20.05,0:10:21.88,Default,,0,0,0,,{\b1}which of these stocks\Nwould you buy?{\b0}
+Dialogue: 1,0:10:21.92,0:10:24.72,Default,,0,0,0,,{\b1}Cyan! My son got accepted\Nto three schools!{\b0}
+Dialogue: 1,0:10:24.93,0:10:27.35,Default,,0,0,0,,{\b1}What do you think, which one\Nwill best suit my boy?{\b0}
+Dialogue: 1,0:10:28.01,0:10:29.97,Default,,0,0,0,,{\b1}You will be a genius someday,{\b0}
+Dialogue: 1,0:10:30.01,0:10:31.93,Default,,0,0,0,,{\b1}and you're going\Nto owe it all to her,{\b0}
+Dialogue: 1,0:10:31.98,0:10:33.81,Default,,0,0,0,,{\b1}little lucky star Cyan!{\b0}
+Dialogue: 1,0:10:34.48,0:10:37.77,Default,,0,0,0,,{\b1}[crowd clamoring]{\b0}
+Dialogue: 1,0:10:39.57,0:10:40.94,Default,,0,0,0,,{\b1}[breathes shakily]{\b0}
+Dialogue: 1,0:10:40.98,0:10:44.32,Default,,0,0,0,,{\b1}[screaming]{\b0}
+Dialogue: 1,0:10:46.16,0:10:47.87,Default,,0,0,0,,{\b1}[knocking on door]{\b0}
+Dialogue: 1,0:10:49.49,0:10:51.08,Default,,0,0,0,,{\b1}Is now a good time?{\b0}
+Dialogue: 1,0:10:51.12,0:10:52.83,Default,,0,0,0,,{\b1}Will I be able to see the girl?{\b0}
+Dialogue: 1,0:10:53.16,0:10:55.25,Default,,0,0,0,,{\b1}Yes, but you'll only\Nhave a minute.{\b0}
+Dialogue: 1,0:10:55.37,0:10:57.13,Default,,0,0,0,,{\b1}-Quick.\N-[RELATIVE] At last.{\b0}
+Dialogue: 1,0:10:57.25,0:10:58.59,Default,,0,0,0,,{\b1}What an honor it is to{\b0}
+Dialogue: 1,0:10:58.63,0:11:00.88,Default,,0,0,0,,{\b1}finally meet\Nthe miracle worker!{\b0}
+Dialogue: 1,0:11:01.17,0:11:03.13,Default,,0,0,0,,{\b1}My husband is gravely ill.{\b0}
+Dialogue: 1,0:11:03.30,0:11:05.13,Default,,0,0,0,,{\b1}Please help my darling\Nfight through it{\b0}
+Dialogue: 1,0:11:05.17,0:11:07.18,Default,,0,0,0,,{\b1}and let his recovery be swift.{\b0}
+Dialogue: 1,0:11:07.89,0:11:09.10,Default,,0,0,0,,{\b1}Here.\NFor you.{\b0}
+Dialogue: 1,0:11:09.22,0:11:10.55,Default,,0,0,0,,{\b1}-A small token.\N-Got it, thank you,{\b0}
+Dialogue: 1,0:11:10.60,0:11:11.89,Default,,0,0,0,,{\b1}-he'll be fine.\N-[door slams shut]{\b0}
+Dialogue: 1,0:11:12.76,0:11:15.93,Default,,0,0,0,,{\b1}A good deed is only truly good\Nwhen you keep it to yourself{\b0}
+Dialogue: 1,0:11:15.98,0:11:17.85,Default,,0,0,0,,{\b1}and don't brag about it\Nto your friends.{\b0}
+Dialogue: 1,0:11:17.89,0:11:21.15,Default,,0,0,0,,{\b1}So make sure not to tell anyone\Nwhat you and I got up to today.{\b0}
+Dialogue: 1,0:11:21.19,0:11:22.69,Default,,0,0,0,,{\b1}[DEAN]\NMiss Zhao.{\b0}
+Dialogue: 1,0:11:23.23,0:11:24.78,Default,,0,0,0,,{\b1}I'm disappointed in you.{\b0}
+Dialogue: 1,0:11:24.82,0:11:26.07,Default,,0,0,0,,{\b1}She isn't a money tree.{\b0}
+Dialogue: 1,0:11:26.11,0:11:27.82,Default,,0,0,0,,{\b1}[ZHAO]\NIt wasn't about the money!{\b0}
+Dialogue: 1,0:11:27.86,0:11:29.41,Default,,0,0,0,,{\b1}That was a family member!{\b0}
+Dialogue: 1,0:11:29.45,0:11:30.70,Default,,0,0,0,,{\b1}Her husband is ill,{\b0}
+Dialogue: 1,0:11:30.74,0:11:32.41,Default,,0,0,0,,{\b1}and she thought\NCyan could help him.{\b0}
+Dialogue: 1,0:11:32.45,0:11:33.74,Default,,0,0,0,,{\b1}She forced the money on me,{\b0}
+Dialogue: 1,0:11:33.79,0:11:35.25,Default,,0,0,0,,{\b1}I promise that\NI was going to donate it{\b0}
+Dialogue: 1,0:11:35.29,0:11:36.58,Default,,0,0,0,,{\b1}to the orphanage--{\b0}
+Dialogue: 1,0:11:36.62,0:11:38.25,Default,,0,0,0,,{\b1}I don't accept dirty money.{\b0}
+Dialogue: 1,0:11:38.46,0:11:40.50,Default,,0,0,0,,{\b1}A donation like that\Nis worthless!{\b0}
+Dialogue: 1,0:11:40.59,0:11:41.75,Default,,0,0,0,,{\b1}Dean, I'm sorry, I...!{\b0}
+Dialogue: 1,0:11:41.79,0:11:43.38,Default,,0,0,0,,{\b1}[gasps]\NPlease forgive me,{\b0}
+Dialogue: 1,0:11:43.42,0:11:44.84,Default,,0,0,0,,{\b1}I'll never\Nmake that mistake again.{\b0}
+Dialogue: 1,0:11:44.88,0:11:46.88,Default,,0,0,0,,{\b1}-[DEAN] Cyan.\N-[ZHAO] I swear on my life!{\b0}
+Dialogue: 1,0:11:46.92,0:11:47.92,Default,,0,0,0,,{\b1}You have a gift.{\b0}
+Dialogue: 1,0:11:48.01,0:11:50.01,Default,,0,0,0,,{\b1}That said, if they abuse it,{\b0}
+Dialogue: 1,0:11:50.14,0:11:51.30,Default,,0,0,0,,{\b1}come tell me.{\b0}
+Dialogue: 1,0:11:51.64,0:11:55.23,Default,,0,0,0,,{\b1}[bell tolling]{\b0}
+Dialogue: 1,0:11:58.35,0:12:02.65,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:12:14.74,0:12:17.58,Default,,0,0,0,,{\b1}This adorable charm has\Nbeen blessed by Cyan,{\b0}
+Dialogue: 1,0:12:17.62,0:12:19.21,Default,,0,0,0,,{\b1}our lucky star herself.{\b0}
+Dialogue: 1,0:12:19.25,0:12:21.75,Default,,0,0,0,,{\b1}[FEMALE 1] That's amazing!\NBut how much does it cost?{\b0}
+Dialogue: 1,0:12:21.79,0:12:23.04,Default,,0,0,0,,{\b1}[Zhao chuckles]{\b0}
+Dialogue: 1,0:12:23.09,0:12:24.71,Default,,0,0,0,,{\b1}[ZHAO]\NBlessings are free, of course!{\b0}
+Dialogue: 1,0:12:24.75,0:12:26.01,Default,,0,0,0,,{\b1}It's all yours.{\b0}
+Dialogue: 1,0:12:26.38,0:12:27.59,Default,,0,0,0,,{\b1}Thanks to you,{\b0}
+Dialogue: 1,0:12:27.63,0:12:29.76,Default,,0,0,0,,{\b1}we've been able to\Ndo so much good.{\b0}
+Dialogue: 1,0:12:30.39,0:12:32.64,Default,,0,0,0,,{\b1}Perfect!\NMy exams are soon.{\b0}
+Dialogue: 1,0:12:32.68,0:12:33.80,Default,,0,0,0,,{\b1}-Hope this works!\N-I was nervous{\b0}
+Dialogue: 1,0:12:33.85,0:12:35.18,Default,,0,0,0,,{\b1}about tryouts this spring.{\b0}
+Dialogue: 1,0:12:35.22,0:12:36.27,Default,,0,0,0,,{\b1}Not anymore!{\b0}
+Dialogue: 1,0:12:36.31,0:12:38.48,Default,,0,0,0,,{\b1}[all chuckle]{\b0}
+Dialogue: 1,0:12:38.52,0:12:40.35,Default,,0,0,0,,{\b1}Look at their smiling faces.{\b0}
+Dialogue: 1,0:12:40.85,0:12:43.81,Default,,0,0,0,,{\b1}Thanks to your work,\Nthey have hope now.{\b0}
+Dialogue: 1,0:12:45.36,0:12:46.61,Default,,0,0,0,,{\b1}You have allowed us to{\b0}
+Dialogue: 1,0:12:46.65,0:12:48.99,Default,,0,0,0,,{\b1}accomplish something\Ntruly beautiful.{\b0}
+Dialogue: 1,0:12:50.45,0:12:51.86,Default,,0,0,0,,{\b1}[BOY 3]\NYou cheater!{\b0}
+Dialogue: 1,0:12:52.37,0:12:53.95,Default,,0,0,0,,{\b1}You said best outta three!{\b0}
+Dialogue: 1,0:12:54.41,0:12:56.08,Default,,0,0,0,,{\b1}You lost, so it's my turn!{\b0}
+Dialogue: 1,0:12:56.12,0:12:58.29,Default,,0,0,0,,{\b1}No, it's mine, ya dummy!{\b0}
+Dialogue: 1,0:12:58.71,0:13:00.33,Default,,0,0,0,,{\b1}[BOY 3]\NWhatever, I quit.{\b0}
+Dialogue: 1,0:13:00.37,0:13:01.75,Default,,0,0,0,,{\b1}[BOY 4]\NMe, too!{\b0}
+Dialogue: 1,0:13:13.97,0:13:15.26,Default,,0,0,0,,{\b1}[chuckles softly]{\b0}
+Dialogue: 1,0:13:16.89,0:13:18.14,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:13:18.39,0:13:21.31,Default,,0,0,0,,{\b1}[wind whooshing]{\b0}
+Dialogue: 1,0:13:23.31,0:13:26.48,Default,,0,0,0,,{\b1}[insects chirping]{\b0}
+Dialogue: 1,0:13:27.07,0:13:29.03,Default,,0,0,0,,{\b1}[QUEEN]\NWe give our heroes power.{\b0}
+Dialogue: 1,0:13:29.24,0:13:31.40,Default,,0,0,0,,{\b1}And in turn,\Nwe suffer the consequences{\b0}
+Dialogue: 1,0:13:31.45,0:13:33.24,Default,,0,0,0,,{\b1}of their\Nnever-ending conflicts.{\b0}
+Dialogue: 1,0:13:33.82,0:13:36.58,Default,,0,0,0,,{\b1}Many of us have lived through\Nunimaginable disasters{\b0}
+Dialogue: 1,0:13:36.62,0:13:38.37,Default,,0,0,0,,{\b1}caused by those conflicts.{\b0}
+Dialogue: 1,0:13:39.70,0:13:41.50,Default,,0,0,0,,{\b1}The Commission has\Ntried many methods{\b0}
+Dialogue: 1,0:13:41.54,0:13:43.29,Default,,0,0,0,,{\b1}of controlling heroes' affairs.{\b0}
+Dialogue: 1,0:13:43.63,0:13:44.75,Default,,0,0,0,,{\b1}But their solutions are only...{\b0}
+Dialogue: 1,0:13:44.79,0:13:46.00,Default,,0,0,0,,{\b1}[LUO]\NHave a seat.{\b0}
+Dialogue: 1,0:13:46.21,0:13:47.88,Default,,0,0,0,,{\b1}[QUEEN]\NWhat they fail to recognize{\b0}
+Dialogue: 1,0:13:47.92,0:13:50.05,Default,,0,0,0,,{\b1}is that heroes are forged\Nby the will of the people.{\b0}
+Dialogue: 1,0:13:50.30,0:13:52.92,Default,,0,0,0,,{\b1}And the will of the people\Nisn't easy to regulate.{\b0}
+Dialogue: 1,0:13:53.59,0:13:56.72,Default,,0,0,0,,{\b1}Only through better guidance\Ncan we achieve better order.{\b0}
+Dialogue: 1,0:13:57.01,0:13:58.14,Default,,0,0,0,,{\b1}And this...{\b0}
+Dialogue: 1,0:13:58.18,0:14:00.10,Default,,0,0,0,,{\b1}is why I want to become X.{\b0}
+Dialogue: 1,0:14:00.43,0:14:03.23,Default,,0,0,0,,{\b1}I will guide this world\Ntoward the order it deserves.{\b0}
+Dialogue: 1,0:14:03.52,0:14:04.85,Default,,0,0,0,,{\b1}And as X...{\b0}
+Dialogue: 1,0:14:05.44,0:14:07.56,Default,,0,0,0,,{\b1}Who's that you're listening to?{\b0}
+Dialogue: 1,0:14:08.98,0:14:10.40,Default,,0,0,0,,{\b1}Some girl.{\b0}
+Dialogue: 1,0:14:10.44,0:14:12.24,Default,,0,0,0,,{\b1}She wants to be a hero\Nand change the world.{\b0}
+Dialogue: 1,0:14:12.90,0:14:15.45,Default,,0,0,0,,{\b1}[QUEEN] I will abolish\Nthe Trust Value system,{\b0}
+Dialogue: 1,0:14:15.66,0:14:17.58,Default,,0,0,0,,{\b1}And vanquish chaos for good.{\b0}
+Dialogue: 1,0:14:18.08,0:14:20.58,Default,,0,0,0,,{\b1}I will be the hero\Nwho creates order!{\b0}
+Dialogue: 1,0:14:20.87,0:14:22.25,Default,,0,0,0,,{\b1}[door shuts]{\b0}
+Dialogue: 1,0:14:24.58,0:14:25.75,Default,,0,0,0,,{\b1}I'm impressed.{\b0}
+Dialogue: 1,0:14:26.21,0:14:28.75,Default,,0,0,0,,{\b1}You turned your own graduation\Ninto a rally.{\b0}
+Dialogue: 1,0:14:29.80,0:14:31.34,Default,,0,0,0,,{\b1}You're the talk of the town.{\b0}
+Dialogue: 1,0:14:31.38,0:14:33.67,Default,,0,0,0,,{\b1}Are stunts like this\Ngonna be a thing for you, or?{\b0}
+Dialogue: 1,0:14:34.42,0:14:36.80,Default,,0,0,0,,{\b1}Well, if I'm going\Nto become X one day,{\b0}
+Dialogue: 1,0:14:37.22,0:14:38.30,Default,,0,0,0,,{\b1}then, of course.{\b0}
+Dialogue: 1,0:14:38.39,0:14:40.10,Default,,0,0,0,,{\b1}Better start\Ngetting used to it.{\b0}
+Dialogue: 1,0:14:40.14,0:14:41.47,Default,,0,0,0,,{\b1}[Liu exhales]{\b0}
+Dialogue: 1,0:14:41.52,0:14:42.93,Default,,0,0,0,,{\b1}[LIU] I know\Nwe've been strict with you,{\b0}
+Dialogue: 1,0:14:42.98,0:14:44.27,Default,,0,0,0,,{\b1}and you've never\Ndisappointed us once,{\b0}
+Dialogue: 1,0:14:44.31,0:14:45.77,Default,,0,0,0,,{\b1}but please remember.{\b0}
+Dialogue: 1,0:14:46.10,0:14:48.19,Default,,0,0,0,,{\b1}Modesty is important.{\b0}
+Dialogue: 1,0:14:49.52,0:14:50.94,Default,,0,0,0,,{\b1}That's enough parenting.{\b0}
+Dialogue: 1,0:14:51.27,0:14:52.53,Default,,0,0,0,,{\b1}I settled the deal with Mickey.{\b0}
+Dialogue: 1,0:14:52.61,0:14:54.65,Default,,0,0,0,,{\b1}You'll sign\Nthe contract with DOS.{\b0}
+Dialogue: 1,0:14:54.90,0:14:56.95,Default,,0,0,0,,{\b1}And then when you turn 18,\Nyou can start your career--{\b0}
+Dialogue: 1,0:14:56.99,0:14:59.62,Default,,0,0,0,,{\b1}Dad, no.\NI can't start at 18.{\b0}
+Dialogue: 1,0:14:59.91,0:15:00.99,Default,,0,0,0,,{\b1}I'll have already made it{\b0}
+Dialogue: 1,0:15:01.03,0:15:02.83,Default,,0,0,0,,{\b1}into the top ten heroes\Nby then.{\b0}
+Dialogue: 1,0:15:03.25,0:15:04.58,Default,,0,0,0,,{\b1}[ANCHOR 2]\NMister Matchstick{\b0}
+Dialogue: 1,0:15:04.62,0:15:06.29,Default,,0,0,0,,{\b1}and Miss Blazing Fire's\Nreputations{\b0}
+Dialogue: 1,0:15:06.33,0:15:08.67,Default,,0,0,0,,{\b1}have gone up in flames\Nthanks to a recent scandal.{\b0}
+Dialogue: 1,0:15:08.79,0:15:11.50,Default,,0,0,0,,{\b1}As last season's hottest couple\Nfalls from the rankings,{\b0}
+Dialogue: 1,0:15:11.55,0:15:13.51,Default,,0,0,0,,{\b1}who will rise up\Nto take their places?{\b0}
+Dialogue: 1,0:15:17.26,0:15:18.60,Default,,0,0,0,,{\b1}[clatters]{\b0}
+Dialogue: 1,0:15:19.05,0:15:20.51,Default,,0,0,0,,{\b1}Uh?\NHuh!{\b0}
+Dialogue: 1,0:15:21.18,0:15:23.77,Default,,0,0,0,,{\b1}Don't know how I missed it,\Nbut you're dressed super weird.{\b0}
+Dialogue: 1,0:15:23.81,0:15:25.23,Default,,0,0,0,,{\b1}Weird?{\b0}
+Dialogue: 1,0:15:25.27,0:15:27.31,Default,,0,0,0,,{\b1}I wear this\Nwhen I'm singing the blessings.{\b0}
+Dialogue: 1,0:15:27.35,0:15:28.73,Default,,0,0,0,,{\b1}I don't get a say in it.{\b0}
+Dialogue: 1,0:15:29.02,0:15:30.44,Default,,0,0,0,,{\b1}Ah!{\b0}
+Dialogue: 1,0:15:30.48,0:15:32.15,Default,,0,0,0,,{\b1}I guess that means\Nyou're the "Sacred Maiden"{\b0}
+Dialogue: 1,0:15:32.19,0:15:33.23,Default,,0,0,0,,{\b1}I keep hearing about!{\b0}
+Dialogue: 1,0:15:33.28,0:15:35.07,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:15:35.90,0:15:38.78,Default,,0,0,0,,{\b1}Hey. Why haven't\NI seen you before?{\b0}
+Dialogue: 1,0:15:38.91,0:15:40.16,Default,,0,0,0,,{\b1}Are you new here?{\b0}
+Dialogue: 1,0:15:40.20,0:15:41.58,Default,,0,0,0,,{\b1}Yup.{\b0}
+Dialogue: 1,0:15:41.62,0:15:43.24,Default,,0,0,0,,{\b1}I got transferred\Nfrom another orphanage.{\b0}
+Dialogue: 1,0:15:43.54,0:15:45.41,Default,,0,0,0,,{\b1}Wanna know a secret?\NC'mere.{\b0}
+Dialogue: 1,0:15:45.58,0:15:47.29,Default,,0,0,0,,{\b1}-Closer.\N-[Cyan gasps]{\b0}
+Dialogue: 1,0:15:47.58,0:15:49.29,Default,,0,0,0,,{\b1}They call me the calamity.{\b0}
+Dialogue: 1,0:15:49.46,0:15:51.34,Default,,0,0,0,,{\b1}Scared?\N[chuckles]{\b0}
+Dialogue: 1,0:15:51.59,0:15:53.17,Default,,0,0,0,,{\b1}[laughs]{\b0}
+Dialogue: 1,0:15:53.80,0:15:55.63,Default,,0,0,0,,{\b1}[ZHAO] Dean.\NWhy would you agree{\b0}
+Dialogue: 1,0:15:55.67,0:15:57.38,Default,,0,0,0,,{\b1}to take that boy in?{\b0}
+Dialogue: 1,0:15:57.42,0:15:59.14,Default,,0,0,0,,{\b1}He's a walking disaster!{\b0}
+Dialogue: 1,0:15:59.18,0:16:01.39,Default,,0,0,0,,{\b1}Every single place he's been...{\b0}
+Dialogue: 1,0:16:01.51,0:16:03.14,Default,,0,0,0,,{\b1}they've all fallen apart!{\b0}
+Dialogue: 1,0:16:03.56,0:16:06.10,Default,,0,0,0,,{\b1}There's been fires\Nand bankruptcies.{\b0}
+Dialogue: 1,0:16:06.14,0:16:09.44,Default,,0,0,0,,{\b1}I heard one orphanage was\Neven washed away in a flood!{\b0}
+Dialogue: 1,0:16:09.56,0:16:11.40,Default,,0,0,0,,{\b1}Listen to me,\Nor we'll be his next victims!{\b0}
+Dialogue: 1,0:16:11.44,0:16:12.82,Default,,0,0,0,,{\b1}[DEAN]\NStop.{\b0}
+Dialogue: 1,0:16:13.57,0:16:15.36,Default,,0,0,0,,{\b1}If I had a fear of uncertainty,{\b0}
+Dialogue: 1,0:16:15.40,0:16:17.28,Default,,0,0,0,,{\b1}I wouldn't be\Nrunning an orphanage.{\b0}
+Dialogue: 1,0:16:17.32,0:16:19.24,Default,,0,0,0,,{\b1}We have become\Na sacred light of hope{\b0}
+Dialogue: 1,0:16:19.28,0:16:22.28,Default,,0,0,0,,{\b1}for the people, by using\Ncompassion to do good.{\b0}
+Dialogue: 1,0:16:22.66,0:16:23.78,Default,,0,0,0,,{\b1}Remember.{\b0}
+Dialogue: 1,0:16:24.24,0:16:25.91,Default,,0,0,0,,{\b1}Every child is equal.{\b0}
+Dialogue: 1,0:16:25.95,0:16:27.04,Default,,0,0,0,,{\b1}Mm-hmm.{\b0}
+Dialogue: 1,0:16:27.20,0:16:29.54,Default,,0,0,0,,{\b1}Take those documents\Nand get out.{\b0}
+Dialogue: 1,0:16:30.71,0:16:31.79,Default,,0,0,0,,{\b1}[papers rustle]{\b0}
+Dialogue: 1,0:16:31.84,0:16:34.54,Default,,0,0,0,,{\b1}[insects chirping]{\b0}
+Dialogue: 1,0:16:34.92,0:16:36.05,Default,,0,0,0,,{\b1}[dice clatters]{\b0}
+Dialogue: 1,0:16:36.09,0:16:38.30,Default,,0,0,0,,{\b1}What?\NYou rolled another six?{\b0}
+Dialogue: 1,0:16:38.34,0:16:40.64,Default,,0,0,0,,{\b1}How come you get all the luck\Nand I get jack squat?{\b0}
+Dialogue: 1,0:16:40.68,0:16:42.09,Default,,0,0,0,,{\b1}[Cyan laughs]{\b0}
+Dialogue: 1,0:16:42.14,0:16:43.72,Default,,0,0,0,,{\b1}Do you want to try\Nand play a different game?{\b0}
+Dialogue: 1,0:16:43.76,0:16:44.89,Default,,0,0,0,,{\b1}I guess.{\b0}
+Dialogue: 1,0:16:44.97,0:16:47.14,Default,,0,0,0,,{\b1}Why are you so lucky, anyway?{\b0}
+Dialogue: 1,0:16:47.60,0:16:48.89,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:16:49.27,0:16:50.31,Default,,0,0,0,,{\b1}I don't know.{\b0}
+Dialogue: 1,0:16:50.35,0:16:51.65,Default,,0,0,0,,{\b1}I just am.{\b0}
+Dialogue: 1,0:16:52.10,0:16:53.23,Default,,0,0,0,,{\b1}[LUO]\NHold on.{\b0}
+Dialogue: 1,0:16:53.27,0:16:54.56,Default,,0,0,0,,{\b1}Gimme your hand.{\b0}
+Dialogue: 1,0:16:56.11,0:16:58.53,Default,,0,0,0,,{\b1}This is something I learned\Nat my last orphanage.{\b0}
+Dialogue: 1,0:16:58.78,0:17:00.53,Default,,0,0,0,,{\b1}The bigger\Nthe number on your wrist.{\b0}
+Dialogue: 1,0:17:00.90,0:17:03.20,Default,,0,0,0,,{\b1}The stronger\Nyour special power is.{\b0}
+Dialogue: 1,0:17:03.45,0:17:05.03,Default,,0,0,0,,{\b1}[CYAN]\NHmm.{\b0}
+Dialogue: 1,0:17:07.04,0:17:09.25,Default,,0,0,0,,{\b1}Whoa!\NYour number is huge!{\b0}
+Dialogue: 1,0:17:09.29,0:17:10.71,Default,,0,0,0,,{\b1}No wonder you're like this.{\b0}
+Dialogue: 1,0:17:10.75,0:17:12.71,Default,,0,0,0,,{\b1}You've gotta tell me\Nhow you got it so high!{\b0}
+Dialogue: 1,0:17:13.04,0:17:14.88,Default,,0,0,0,,{\b1}It's always been that way.{\b0}
+Dialogue: 1,0:17:14.92,0:17:16.09,Default,,0,0,0,,{\b1}I'm not sure why.{\b0}
+Dialogue: 1,0:17:16.25,0:17:17.42,Default,,0,0,0,,{\b1}Uh.{\b0}
+Dialogue: 1,0:17:17.46,0:17:18.63,Default,,0,0,0,,{\b1}I've got one!{\b0}
+Dialogue: 1,0:17:18.84,0:17:20.17,Default,,0,0,0,,{\b1}Look at that!{\b0}
+Dialogue: 1,0:17:20.47,0:17:21.76,Default,,0,0,0,,{\b1}Hm?{\b0}
+Dialogue: 1,0:17:23.05,0:17:24.80,Default,,0,0,0,,{\b1}[LUO] Mine's only\Nin the double digits,{\b0}
+Dialogue: 1,0:17:24.85,0:17:28.14,Default,,0,0,0,,{\b1}but this shows that I have\Na special power just like you!{\b0}
+Dialogue: 1,0:17:29.18,0:17:32.44,Default,,0,0,0,,{\b1}Sure. But why\Nis your number so low?{\b0}
+Dialogue: 1,0:17:32.48,0:17:35.61,Default,,0,0,0,,{\b1}Well, maybe it takes longer\Nfor boys or something,{\b0}
+Dialogue: 1,0:17:35.65,0:17:37.15,Default,,0,0,0,,{\b1}but it'll go up someday!{\b0}
+Dialogue: 1,0:17:37.19,0:17:39.23,Default,,0,0,0,,{\b1}I'll be a hero, just later.{\b0}
+Dialogue: 1,0:17:39.57,0:17:42.11,Default,,0,0,0,,{\b1}The dean said that\NI could become a hero.{\b0}
+Dialogue: 1,0:17:42.40,0:17:44.41,Default,,0,0,0,,{\b1}He told me\NI sort of am one already{\b0}
+Dialogue: 1,0:17:44.45,0:17:46.49,Default,,0,0,0,,{\b1}since I bring people blessings.{\b0}
+Dialogue: 1,0:17:46.62,0:17:48.95,Default,,0,0,0,,{\b1}I just don't get\Nwhy it has to be me?{\b0}
+Dialogue: 1,0:17:49.08,0:17:50.25,Default,,0,0,0,,{\b1}I'm sick of it.{\b0}
+Dialogue: 1,0:17:50.83,0:17:52.58,Default,,0,0,0,,{\b1}I don't want to be a hero.{\b0}
+Dialogue: 1,0:17:53.12,0:17:55.21,Default,,0,0,0,,{\b1}I'd rather be a regular kid.{\b0}
+Dialogue: 1,0:17:55.54,0:17:56.71,Default,,0,0,0,,{\b1}With friends.{\b0}
+Dialogue: 1,0:17:56.84,0:17:58.88,Default,,0,0,0,,{\b1}And clothes that I get to pick.{\b0}
+Dialogue: 1,0:17:59.00,0:18:00.38,Default,,0,0,0,,{\b1}I could be myself.{\b0}
+Dialogue: 1,0:18:00.51,0:18:02.30,Default,,0,0,0,,{\b1}That's all I really wanna be.{\b0}
+Dialogue: 1,0:18:02.72,0:18:05.22,Default,,0,0,0,,{\b1}Dear.\NYour hair's too bright.{\b0}
+Dialogue: 1,0:18:05.64,0:18:06.93,Default,,0,0,0,,{\b1}Let's cover it.{\b0}
+Dialogue: 1,0:18:06.97,0:18:08.85,Default,,0,0,0,,{\b1}The white is far more soothing.{\b0}
+Dialogue: 1,0:18:09.31,0:18:11.14,Default,,0,0,0,,{\b1}Good, but you can do better.{\b0}
+Dialogue: 1,0:18:11.22,0:18:12.39,Default,,0,0,0,,{\b1}Try again.{\b0}
+Dialogue: 1,0:18:12.94,0:18:14.52,Default,,0,0,0,,{\b1}-[all applauding]\N-From this day forth,{\b0}
+Dialogue: 1,0:18:14.56,0:18:17.44,Default,,0,0,0,,{\b1}Cyan will be the sacred symbol\Nof our orphanage.{\b0}
+Dialogue: 1,0:18:18.32,0:18:21.11,Default,,0,0,0,,{\b1}I wanna be allowed\Nto make mistakes.{\b0}
+Dialogue: 1,0:18:24.86,0:18:26.41,Default,,0,0,0,,{\b1}-C'mon! Quick!\N-Huh?{\b0}
+Dialogue: 1,0:18:26.91,0:18:28.91,Default,,0,0,0,,{\b1}[both panting]{\b0}
+Dialogue: 1,0:18:28.95,0:18:30.49,Default,,0,0,0,,{\b1}[CYAN]\NWhere are we going?{\b0}
+Dialogue: 1,0:18:30.54,0:18:33.87,Default,,0,0,0,,{\b1}[both panting]{\b0}
+Dialogue: 1,0:18:42.17,0:18:43.55,Default,,0,0,0,,{\b1}Here.{\b0}
+Dialogue: 1,0:18:45.05,0:18:46.76,Default,,0,0,0,,{\b1}We're gonna break\Nyour good luck curse.{\b0}
+Dialogue: 1,0:18:46.80,0:18:48.18,Default,,0,0,0,,{\b1}With this.{\b0}
+Dialogue: 1,0:18:48.76,0:18:50.10,Default,,0,0,0,,{\b1}Close your eyes.{\b0}
+Dialogue: 1,0:18:50.68,0:18:53.89,Default,,0,0,0,,{\b1}[bell tolling]{\b0}
+Dialogue: 1,0:18:54.02,0:18:57.14,Default,,0,0,0,,{\b1}[birds chirping]{\b0}
+Dialogue: 1,0:18:57.48,0:18:58.77,Default,,0,0,0,,{\b1}[Cyan panting]{\b0}
+Dialogue: 1,0:18:58.82,0:18:59.98,Default,,0,0,0,,{\b1}You're late.{\b0}
+Dialogue: 1,0:19:00.07,0:19:01.48,Default,,0,0,0,,{\b1}Where have you been?{\b0}
+Dialogue: 1,0:19:02.69,0:19:03.90,Default,,0,0,0,,{\b1}I'm sorry.{\b0}
+Dialogue: 1,0:19:03.94,0:19:05.70,Default,,0,0,0,,{\b1}I've been working\Non my new song.{\b0}
+Dialogue: 1,0:19:09.91,0:19:13.20,Default,,0,0,0,,{\b1}[curtains slide]{\b0}
+Dialogue: 1,0:19:14.54,0:19:16.37,Default,,0,0,0,,{\b1}We're fine.\NShe made it.{\b0}
+Dialogue: 1,0:19:16.46,0:19:18.38,Default,,0,0,0,,{\b1}And she prepared a new song.{\b0}
+Dialogue: 1,0:19:21.88,0:19:23.30,Default,,0,0,0,,{\b1}[Cyan singing]{\b0}
+Dialogue: 1,0:19:50.57,0:19:53.54,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:20:25.73,0:20:28.53,Default,,0,0,0,,{\b1}[inhales and exhales]{\b0}
+Dialogue: 1,0:20:29.32,0:20:31.74,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:20:47.30,0:20:48.63,Default,,0,0,0,,{\b1}[all gasp]{\b0}
+Dialogue: 1,0:20:56.26,0:20:57.97,Default,,0,0,0,,{\b1}♪ Nothing matters ♪{\b0}
+Dialogue: 1,0:20:58.02,0:20:59.35,Default,,0,0,0,,{\b1}♪ But for my dreams ♪{\b0}
+Dialogue: 1,0:20:59.39,0:21:01.98,Default,,0,0,0,,{\b1}♪ Of never giving up\Non myself ♪{\b0}
+Dialogue: 1,0:21:02.02,0:21:04.52,Default,,0,0,0,,{\b1}♪ Every moment of my life ♪{\b0}
+Dialogue: 1,0:21:04.69,0:21:07.78,Default,,0,0,0,,{\b1}♪ I'll carry it\Non to my highway ♪{\b0}
+Dialogue: 1,0:21:07.82,0:21:09.57,Default,,0,0,0,,{\b1}♪ I'm not scared\Nof being alone ♪{\b0}
+Dialogue: 1,0:21:09.61,0:21:10.78,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:21:10.82,0:21:13.28,Default,,0,0,0,,{\b1}♪ Heading in my own direction ♪{\b0}
+Dialogue: 1,0:21:13.32,0:21:16.04,Default,,0,0,0,,{\b1}♪ There's no time\Nfor me to lay back ♪{\b0}
+Dialogue: 1,0:21:16.08,0:21:20.62,Default,,0,0,0,,{\b1}♪ Holding onto people\Nrising to the stars ♪{\b0}
+Dialogue: 1,0:21:21.83,0:21:23.92,Default,,0,0,0,,{\b1}♪ I'll be takin' actions ♪{\b0}
+Dialogue: 1,0:21:23.96,0:21:25.25,Default,,0,0,0,,{\b1}♪ No directions ♪{\b0}
+Dialogue: 1,0:21:25.29,0:21:27.59,Default,,0,0,0,,{\b1}♪ I just wanna be\Nwho I wanna be ♪{\b0}
+Dialogue: 1,0:21:27.63,0:21:29.51,Default,,0,0,0,,{\b1}♪ I don't need instructions ♪{\b0}
+Dialogue: 1,0:21:29.55,0:21:30.88,Default,,0,0,0,,{\b1}♪ Nor directions ♪{\b0}
+Dialogue: 1,0:21:30.92,0:21:32.97,Default,,0,0,0,,{\b1}♪ This is all he wants,\Nyou know ♪{\b0}
+Dialogue: 1,0:21:33.09,0:21:35.01,Default,,0,0,0,,{\b1}♪ When I'm lost\Nand starting to fall ♪{\b0}
+Dialogue: 1,0:21:35.05,0:21:36.60,Default,,0,0,0,,{\b1}♪ let me fly alone ♪{\b0}
+Dialogue: 1,0:21:36.64,0:21:38.81,Default,,0,0,0,,{\b1}♪ Oh, I've been waiting\Nfor this some more ♪{\b0}
+Dialogue: 1,0:21:38.89,0:21:41.60,Default,,0,0,0,,{\b1}♪ That he's calling me along ♪{\b0}
+Dialogue: 1,0:21:41.64,0:21:42.98,Default,,0,0,0,,{\b1}♪ Another dawn ♪{\b0}
+Dialogue: 1,0:21:43.06,0:21:47.69,Default,,0,0,0,,{\b1}♪ And shine the whole\Nnew side of heart ♪{\b0}
+Dialogue: 1,0:21:50.78,0:21:53.53,Default,,0,0,0,,{\b1}[indistinct chatter]{\b0}
+Dialogue: 1,0:21:53.61,0:21:56.41,Default,,0,0,0,,{\b1}Enough of this farce,\Nyou need to fix it now!{\b0}
+Dialogue: 1,0:21:58.45,0:22:00.16,Default,,0,0,0,,{\b1}[both panting]{\b0}
+Dialogue: 1,0:22:11.92,0:22:13.51,Default,,0,0,0,,{\b1}[pants]{\b0}
+Dialogue: 1,0:22:13.72,0:22:15.01,Default,,0,0,0,,{\b1}[LUO]\NHere.{\b0}
+Dialogue: 1,0:22:15.18,0:22:17.01,Default,,0,0,0,,{\b1}We're gonna break\Nyour good luck curse.{\b0}
+Dialogue: 1,0:22:17.05,0:22:18.35,Default,,0,0,0,,{\b1}With this.{\b0}
+Dialogue: 1,0:22:18.72,0:22:20.02,Default,,0,0,0,,{\b1}Close your eyes.{\b0}
+Dialogue: 1,0:22:22.31,0:22:23.73,Default,,0,0,0,,{\b1}Now turn this way.{\b0}
+Dialogue: 1,0:22:24.69,0:22:26.77,Default,,0,0,0,,{\b1}Ahead, there's a red dot.{\b0}
+Dialogue: 1,0:22:27.23,0:22:29.73,Default,,0,0,0,,{\b1}If you're as lucky as they say,\Nyou'll hit it.{\b0}
+Dialogue: 1,0:22:29.82,0:22:31.82,Default,,0,0,0,,{\b1}A perfect bullseye.{\b0}
+Dialogue: 1,0:22:33.57,0:22:34.99,Default,,0,0,0,,{\b1}Three.{\b0}
+Dialogue: 1,0:22:35.66,0:22:36.70,Default,,0,0,0,,{\b1}Two.{\b0}
+Dialogue: 1,0:22:36.74,0:22:37.74,Default,,0,0,0,,{\b1}[breathes shakily]{\b0}
+Dialogue: 1,0:22:37.78,0:22:39.12,Default,,0,0,0,,{\b1}[LUO]\NOne!{\b0}
+Dialogue: 1,0:22:39.20,0:22:42.54,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:22:52.26,0:22:54.38,Default,,0,0,0,,{\b1}[fire alarm ringing]{\b0}
+Dialogue: 1,0:22:54.42,0:22:56.55,Default,,0,0,0,,{\b1}[water trickling]{\b0}
+Dialogue: 1,0:22:56.59,0:22:57.89,Default,,0,0,0,,{\b1}Uh.{\b0}
+Dialogue: 1,0:23:02.14,0:23:03.31,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:23:03.81,0:23:05.48,Default,,0,0,0,,{\b1}See?\NJust because you're lucky{\b0}
+Dialogue: 1,0:23:05.52,0:23:08.19,Default,,0,0,0,,{\b1}doesn't mean you can't have\Na rainy day now and then.{\b0}
+Dialogue: 1,0:23:10.69,0:23:13.24,Default,,0,0,0,,{\b1}[both laughing]{\b0}
+Dialogue: 1,0:23:13.28,0:23:14.61,Default,,0,0,0,,{\b1}[fire alarm rings]{\b0}
+Dialogue: 1,0:23:14.65,0:23:16.24,Default,,0,0,0,,{\b1}[MALE]\NOver here!{\b0}
+Dialogue: 1,0:23:16.49,0:23:17.57,Default,,0,0,0,,{\b1}This way!{\b0}
+Dialogue: 1,0:23:17.95,0:23:21.04,Default,,0,0,0,,{\b1}C'mon! Hurry!\NYou gotta go!{\b0}
+Dialogue: 1,0:23:21.62,0:23:22.87,Default,,0,0,0,,{\b1}[door slams shut]{\b0}
+Dialogue: 1,0:23:23.20,0:23:25.04,Default,,0,0,0,,{\b1}[both pant]{\b0}
+Dialogue: 1,0:23:25.87,0:23:28.29,Default,,0,0,0,,{\b1}[DEAN]\NMy dream is to help the world.{\b0}
+Dialogue: 1,0:23:28.67,0:23:30.29,Default,,0,0,0,,{\b1}To become a hero.{\b0}
+Dialogue: 1,0:23:30.88,0:23:33.17,Default,,0,0,0,,{\b1}You will not take that from me.{\b0}
+Dialogue: 1,0:23:34.21,0:23:35.51,Default,,0,0,0,,{\b1}And you...{\b0}
+Dialogue: 1,0:23:35.67,0:23:37.30,Default,,0,0,0,,{\b1}will not leave.{\b0}
+
+ 
